@@ -273,8 +273,8 @@ class Oli_SL_Dealer_Sheet {
 			}
 			// One dealer row uses an email address as its name in the source sheet.
 			if ( isset( $data['title'] ) && is_string( $data['title'] ) && is_email( trim( $data['title'] ) ) ) {
-				$city           = isset( $data['city'] ) ? trim( (string) $data['city'] ) : '';
-				$data['title']  = '' !== $city ? $city : __( 'Dealer', 'oli-store-locator' );
+				$city          = isset( $data['city'] ) ? trim( (string) $data['city'] ) : '';
+				$data['title'] = '' !== $city ? $city : __( 'Dealer', 'oli-store-locator' );
 				// The slug was generated from the email name; do not expose it either.
 				$data['permalink'] = '';
 			}
