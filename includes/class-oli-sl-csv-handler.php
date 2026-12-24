@@ -347,6 +347,12 @@ class Oli_SL_CSV_Handler {
 		if ( ! empty( $data['Categories'] ) ) {
 			$categories = array_map( 'trim', explode( '|', $data['Categories'] ) );
 			wp_set_object_terms( $store_id, $categories, 'oli_store_category' );
+		} elseif ( isset( $data['Categories'] ) && Oli_SL_Dealer_Sheet::enabled() ) {
+			wp_set_object_terms( $store_id, array(), 'oli_store_category' );
+		}
+
+		if ( Oli_SL_Dealer_Sheet::enabled() ) {
+			delete_post_meta( $store_id, '_oli_sl_email' );
 		}
 
 		if ( ! empty( $data['Tags'] ) ) {

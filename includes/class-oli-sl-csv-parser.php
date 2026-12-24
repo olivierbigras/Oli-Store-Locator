@@ -278,6 +278,7 @@ class Oli_SL_CSV_Parser {
 		}
 
 		$mapped = array();
+		$kept   = array();
 		foreach ( (array) $rows as $row ) {
 			$item = array();
 			foreach ( $column_map as $field => $index ) {
@@ -291,8 +292,22 @@ class Oli_SL_CSV_Parser {
 			}
 			if ( ! empty( $item ) ) {
 				$mapped[] = $item;
+				$kept[]   = $row;
 			}
 		}
+
+		/**
+		 * Filter mapped rows (e.g. dealer sheet compatibility).
+		 *
+		 * @param array $mapped  Mapped rows.
+		 * @param array $kept    Raw rows aligned with $mapped.
+		 * @param array $headers Header labels.
+		 */
+		if ( class_exists( 'Oli_SL_Dealer_Sheet' ) ) {
+			$mapped = Oli_SL_Dealer_Sheet::normalize_rows( $mapped, $kept, $headers );
+		}
+
+		$mapped = apply_filters( 'oli_sl_mapped_rows', $mapped, $kept, $headers );
 
 		return $mapped;
 	}

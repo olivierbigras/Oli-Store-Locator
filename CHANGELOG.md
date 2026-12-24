@@ -2,6 +2,34 @@
 
 All notable changes to Oli Store Locator are documented in this file.
 
+## 0.3.0 — 2026-12-24
+
+### Added
+
+- Dealer sheet compatibility (Settings → Google Sheets): reads the Godin “Master Dealers” / StorePoint export as-is. Comma-separated brands in the tags column and brand columns (Godin, Seagull, Norman, A&L, S&P, La Patrie, TRIC) become the category (brand) filter; A&L and S&P are shown as Art & Lutherie and Simon & Patrick.
+- In dealer mode, email, rep and customer number columns are never imported, previously stored emails are removed on sync, and emails are stripped from public search results.
+- Dealer mode normalizes countries (CA → Canada, USA → United States), websites (adds https://, drops N/A / “NO - …”), phone numbers (trailing “Ext.”), and merges identical duplicate rows, keeping the copy that lists brands.
+- Country and province/state drop-down filters (Settings → Search). The region list is limited to the selected country; both filters re-run the search on change.
+- “Godin Guitars” design preset (Settings → Design): minimal black-and-white layout matching godinguitars.com, brand pills, serif italic dealer names, responsive map/list.
+- Godin preset: French labels on TranslatePress /fr/ pages (including the search placeholder), and brand filters re-run the search on change.
+- Filter oli_sl_mapped_rows and oli_sl_dealer_brand_columns.
+- Unit tests for the dealer sheet format (tests/fixtures/godin-master-dealers.csv).
+
+### Fixed
+
+- Godin preset: brand pills were stacked vertically (the base field column layout); they now sit on one wrapping row.
+- Dealer mode: store names and brands containing apostrophes or ampersands were shown double-encoded; public store data is now decoded before the front end escapes it.
+- Godin preset on TranslatePress /fr/: the search placeholder, "All countries" and "All provinces / states" stayed English because TranslatePress had not set its language yet when the shortcode rendered; the /fr/ URL is now checked first, the stored placeholder goes through the label filter, and country names are shown in French (filter values unchanged).
+- Address suggestions stayed open over the filters after a search was submitted.
+- Google Sheets sync: overlapping batch workers (cron plus a manual run) could replay the same batch and create duplicate stores. Each batch is now claimed with an atomic option mutex; a second worker skips instead of replaying.
+- The oli-sl-godin-preset body class is now added only on pages that contain the locator.
+- Godin preset on mobile: a tall, narrow map fitted to all dealers zoomed out to world level and showed grey bands above the tiles; the minimum zoom now keeps the map covered and the view stays within the poles.
+- The search radius circle is no longer drawn when the radius is effectively unlimited (5000 km or more), which drew a circle around the whole world.
+- Address suggestions could reopen over the filters after a search when the suggestion request was still in flight.
+- Godin preset on TranslatePress /fr/: "All countries" and "All provinces / states" were reset to English by TranslatePress gettext handling when its own translation was empty; these two labels no longer go through gettext.
+- "Near me" keeps the current result list when location is denied or blocked, instead of emptying it.
+- Dealer mode: a dealer whose name is an email address in the source sheet is shown under its city, and its slug (built from that email) is not exposed.
+
 ## 0.2.4 — 2026-10-23
 
 ### Fixed

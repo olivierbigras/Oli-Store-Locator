@@ -22,15 +22,17 @@ class Oli_SL_Search {
 	 */
 	public static function search_stores( $args = array() ) {
 		$defaults = array(
-			'lat'         => '',
-			'lng'         => '',
-			'radius'      => oli_sl_get_option( 'search_radius', '50' ),
-			'max_results' => oli_sl_get_option( 'max_results', '25' ),
-			'category'    => '',
-			'unit'        => oli_sl_get_option( 'distance_unit', 'km' ),
-			'name'        => '',
-			'country'     => '',
-			'search'      => '',
+			'lat'            => '',
+			'lng'            => '',
+			'radius'         => oli_sl_get_option( 'search_radius', '50' ),
+			'max_results'    => oli_sl_get_option( 'max_results', '25' ),
+			'category'       => '',
+			'unit'           => oli_sl_get_option( 'distance_unit', 'km' ),
+			'name'           => '',
+			'country'        => '',
+			'search'         => '',
+			'filter_country' => '',
+			'filter_region'  => '',
 		);
 
 		$args = wp_parse_args( $args, $defaults );
@@ -153,6 +155,25 @@ class Oli_SL_Search {
 
 		if ( empty( $stores ) && $nearest && oli_sl_is_enabled( oli_sl_get_option( 'find_nearest', '0' ) ) ) {
 			$stores[] = $nearest;
+		}
+
+		$filter_country = strtolower( trim( (string) $args['filter_country'] ) );
+		$filter_region  = strtolower( trim( (string) $args['filter_region'] ) );
+		if ( '' !== $filter_country || '' !== $filter_region ) {
+			$stores = array_values(
+				array_filter(
+					$stores,
+					function ( $store ) use ( $filter_country, $filter_region ) {
+						if ( '' !== $filter_country && strtolower( trim( (string) $store['country'] ) ) !== $filter_country ) {
+							return false;
+						}
+						if ( '' !== $filter_region && strtolower( trim( (string) $store['state'] ) ) !== $filter_region ) {
+							return false;
+						}
+						return true;
+					}
+				)
+			);
 		}
 
 		$sort_by    = oli_sl_get_option( 'sort_by', 'distance' );
@@ -362,8 +383,9 @@ class Oli_SL_Search {
 		$like_timeout = $wpdb->esc_like( '_transient_timeout_oli_sl_geo_' ) . '%';
 		// phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- bulk transient cleanup.
 		$wpdb->query( $wpdb->prepare( "DELETE FROM {$wpdb->options} WHERE option_name LIKE %s", $like_timeout ) );
-	}
 
+		delete_transient( 'oli_sl_filter_values' );
+	}
 	/**
 	 * Clear search cache.
 	 */
@@ -377,5 +399,7 @@ class Oli_SL_Search {
 		$like_timeout = $wpdb->esc_like( '_transient_timeout_oli_sl_search_' ) . '%';
 		// phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- bulk transient cleanup.
 		$wpdb->query( $wpdb->prepare( "DELETE FROM {$wpdb->options} WHERE option_name LIKE %s", $like_timeout ) );
+
+		delete_transient( 'oli_sl_filter_values' );
 	}
 }

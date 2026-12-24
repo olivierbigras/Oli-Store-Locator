@@ -90,6 +90,7 @@ class Oli_SL_Settings {
 			'map_style_preset',
 			'leaflet_tiles',
 			'category_filter_type',
+			'design_preset',
 			'hours_format',
 			'store_slug',
 			'sheets_sync_frequency',

@@ -133,6 +133,26 @@ class Oli_SL_Google_Sheets_Sync {
 	 * @return array
 	 */
 	public function process_batch() {
+		if ( ! Oli_SL_Sync_Lock::acquire_batch() ) {
+			// Another worker (cron or manual run) is processing this batch: do not replay it.
+			$state            = get_transient( 'oli_sl_sheets_sync_state' );
+			$state            = is_array( $state ) ? $state : array( 'success' => true );
+			$state['message'] = __( 'Sync in progress…', 'oli-store-locator' );
+			return $state;
+		}
+		try {
+			return $this->process_batch_locked();
+		} finally {
+			Oli_SL_Sync_Lock::release_batch();
+		}
+	}
+
+	/**
+	 * Process one batch while holding the batch mutex.
+	 *
+	 * @return array
+	 */
+	private function process_batch_locked() {
 		Oli_SL_Sync_Lock::acquire();
 		$batches = get_transient( 'oli_sl_sheets_sync_batches' );
 		$state   = get_transient( 'oli_sl_sheets_sync_state' );
