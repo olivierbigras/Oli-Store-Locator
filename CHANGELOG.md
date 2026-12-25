@@ -2,6 +2,12 @@
 
 All notable changes to Oli Store Locator are documented in this file.
 
+## 0.3.1 — 2026-12-24
+
+### Fixed
+
+- Dealer mode: a dealer named after an email address is now imported under its city. Before, only search results hid it; the post title, slug and public REST API still exposed the email.
+
 ## 0.3.0 — 2026-12-24
 
 ### Added

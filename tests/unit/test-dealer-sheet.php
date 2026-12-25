@@ -64,6 +64,12 @@ class Oli_SL_Test_Dealer_Sheet {
 		$results[] = self::assert( '' === Oli_SL_Dealer_Sheet::normalize_website( 'javascript:alert(1)' ), 'Non-URL website dropped' );
 		$results[] = self::assert( 'France' === Oli_SL_Dealer_Sheet::normalize_country( 'France' ), 'Other countries kept' );
 
+		$parsed3   = Oli_SL_CSV_Parser::parse( "name,address,city,country
+shop@example.com,1 Main,Laval,Canada
+" );
+		$rows3     = Oli_SL_CSV_Parser::map_rows( $parsed3['rows'], $parsed3['headers'] );
+		$results[] = self::assert( 'Laval' === $rows3[0]['Name'], 'Email used as dealer name is replaced by the city on import' );
+
 		$GLOBALS['oli_sl_test_options'] = array();
 		return $results;
 	}
