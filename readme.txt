@@ -5,7 +5,7 @@ Tags: store locator, maps, google maps, leaflet, google sheets
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.3.1
+Stable tag: 0.3.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -137,6 +137,9 @@ WP-Cron runs when someone visits the site. With `DISABLE_WP_CRON` defined, hit `
 Copy files from `templates/` to `yourtheme/oli-store-locator/`.
 
 == Changelog ==
+
+= 0.3.2 =
+* Search and autocomplete keep working for visitors on fully cached pages: the nonce is now checked for logged-in users only.
 
 = 0.3.1 =
 * Dealer mode: a dealer named after an email address is imported under its city, so the email never appears in the title, slug or REST API.

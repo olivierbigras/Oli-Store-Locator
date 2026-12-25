@@ -2,6 +2,12 @@
 
 All notable changes to Oli Store Locator are documented in this file.
 
+## 0.3.2 — 2026-12-24
+
+### Fixed
+
+- On full-page cached sites the nonce printed in the page expired before the cache did, so search failed with 403 for visitors. Public search and autocomplete now check the nonce for logged-in users only (both are read-only).
+
 ## 0.3.1 — 2026-12-24
 
 ### Fixed

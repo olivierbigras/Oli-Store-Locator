@@ -18,7 +18,10 @@ class Oli_SL_Ajax {
 	 * Handle store search AJAX request.
 	 */
 	public function search_stores() {
-		check_ajax_referer( 'oli_sl_nonce', 'nonce' );
+		// Public read-only lookup. A logged-out nonce is shared by every visitor and expires inside a full-page cache, so it is only checked for logged-in users.
+		if ( is_user_logged_in() ) {
+			check_ajax_referer( 'oli_sl_nonce', 'nonce' );
+		}
 
 		$lat         = isset( $_POST['lat'] ) ? oli_sl_sanitize_latitude( sanitize_text_field( wp_unslash( $_POST['lat'] ) ) ) : '';
 		$lng         = isset( $_POST['lng'] ) ? oli_sl_sanitize_longitude( sanitize_text_field( wp_unslash( $_POST['lng'] ) ) ) : '';
@@ -95,7 +98,10 @@ class Oli_SL_Ajax {
 	 * Address autocomplete.
 	 */
 	public function autocomplete() {
-		check_ajax_referer( 'oli_sl_nonce', 'nonce' );
+		// Public read-only lookup. A logged-out nonce is shared by every visitor and expires inside a full-page cache, so it is only checked for logged-in users.
+		if ( is_user_logged_in() ) {
+			check_ajax_referer( 'oli_sl_nonce', 'nonce' );
+		}
 
 		$query = isset( $_POST['query'] ) ? sanitize_text_field( wp_unslash( $_POST['query'] ) ) : '';
 		if ( strlen( $query ) < 3 ) {
