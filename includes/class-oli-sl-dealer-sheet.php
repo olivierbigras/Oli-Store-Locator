@@ -231,6 +231,11 @@ class Oli_SL_Dealer_Sheet {
 			}
 
 			$name = isset( $item['Name'] ) ? $item['Name'] : '';
+			// A dealer named after an email address is stored under its city, never under the email.
+			if ( is_email( $name ) ) {
+				$name         = ! empty( $item['City'] ) ? $item['City'] : 'Dealer';
+				$item['Name'] = $name;
+			}
 			if ( '' === $name ) {
 				$out[] = $item; // Skipped later as missing_name.
 				continue;
