@@ -3,9 +3,9 @@ Contributors: bigrat95
 Donate link: https://olivierbigras.com/
 Tags: store locator, maps, google maps, leaflet, google sheets
 Requires at least: 6.5
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.2.4
+Stable tag: 0.3.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -137,6 +137,12 @@ WP-Cron runs when someone visits the site. With `DISABLE_WP_CRON` defined, hit `
 Copy files from `templates/` to `yourtheme/oli-store-locator/`.
 
 == Changelog ==
+
+= 0.3.0 =
+* Dealer sheet compatibility for the Godin "Master Dealers" / StorePoint export: comma-separated brands and brand columns become the brand filter; email, rep and customer number are never imported.
+* Country and province/state filters.
+* Godin Guitars design preset, with French labels on TranslatePress /fr/ pages.
+* Fixes: brand pills layout, double-encoded names, French placeholder and country labels, and an atomic lock so overlapping sync batches cannot create duplicate stores.
 
 = 0.2.4 =
 * After a Google → Leaflet fallback, redraw the last search markers and fit bounds.

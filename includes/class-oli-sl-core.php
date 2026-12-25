@@ -55,6 +55,7 @@ class Oli_SL_Core {
 		require_once OLI_SL_PLUGIN_DIR . 'includes/class-oli-sl-shortcodes.php';
 		require_once OLI_SL_PLUGIN_DIR . 'includes/class-oli-sl-csv-handler.php';
 		require_once OLI_SL_PLUGIN_DIR . 'includes/class-oli-sl-google-sheets-sync.php';
+		require_once OLI_SL_PLUGIN_DIR . 'includes/class-oli-sl-dealer-sheet.php';
 		require_once OLI_SL_PLUGIN_DIR . 'admin/class-oli-sl-admin.php';
 		require_once OLI_SL_PLUGIN_DIR . 'admin/class-oli-sl-settings.php';
 		require_once OLI_SL_PLUGIN_DIR . 'admin/class-oli-sl-metaboxes.php';
@@ -119,6 +120,9 @@ class Oli_SL_Core {
 		$sheets        = new Oli_SL_Google_Sheets_Sync();
 
 		$this->loader->add_filter( 'cron_schedules', $this, 'cron_schedules' );
+		$this->loader->add_filter( 'oli_sl_store_data', 'Oli_SL_Dealer_Sheet', 'filter_store_data' );
+		$this->loader->add_filter( 'oli_sl_label', 'Oli_SL_Dealer_Sheet', 'translate_label', 10, 2 );
+		$this->loader->add_filter( 'body_class', 'Oli_SL_Dealer_Sheet', 'body_class' );
 		$this->loader->add_action( 'wp_enqueue_scripts', $plugin_public, 'register_assets' );
 		$this->loader->add_action( 'wp_enqueue_scripts', $plugin_public, 'maybe_enqueue' );
 		$this->loader->add_action( 'wp_ajax_oli_sl_search_stores', $ajax, 'search_stores' );

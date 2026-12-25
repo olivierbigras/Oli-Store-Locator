@@ -375,6 +375,7 @@
 		if (this.form) {
 			this.form.addEventListener('submit', function (e) {
 				e.preventDefault();
+				self.hideAutocomplete();
 				self.searchFromForm();
 			});
 			this.form.addEventListener('reset', function () {
@@ -401,11 +402,77 @@
 						self.search(data);
 					},
 					function () {
-						self.setStatus(settings.labels.geoDenied);
+						// Keep the current list: only show the message above the existing results.
+						if (self.resultsEl && self.lastStores && self.lastStores.length) {
+							var old = self.resultsEl.querySelector('.oli-sl-status');
+							if (old) {
+								old.parentNode.removeChild(old);
+							}
+							var note = document.createElement('div');
+							note.className = 'oli-sl-status';
+							note.textContent = settings.labels.geoDenied;
+							self.resultsEl.insertBefore(note, self.resultsEl.firstChild);
+						} else {
+							self.setStatus(settings.labels.geoDenied);
+						}
 					}
 				);
 			});
 		}
+		var countryFilter = this.el.querySelector('.oli-sl-country-filter');
+		var regionFilter = this.el.querySelector('.oli-sl-region-filter');
+		var syncRegions = function () {
+			if (!regionFilter) {
+				return;
+			}
+			var country = countryFilter ? countryFilter.value : '';
+			var current = regionFilter.value;
+			var keep = false;
+			Array.prototype.forEach.call(regionFilter.options, function (opt) {
+				if (!opt.value) {
+					return;
+				}
+				var show = !country || opt.getAttribute('data-country') === country;
+				opt.hidden = !show;
+				opt.disabled = !show;
+				if (show && opt.value === current) {
+					keep = true;
+				}
+			});
+			if (!keep) {
+				regionFilter.value = '';
+			}
+		};
+		[countryFilter, regionFilter].forEach(function (sel) {
+			if (sel) {
+				sel.addEventListener('change', function () {
+					syncRegions();
+					if (self.form && self.addressInput && self.addressInput.value) {
+						self.searchFromForm();
+					} else {
+						self.search(self.formSearchData());
+					}
+				});
+			}
+		});
+		if (this.form) {
+			this.form.addEventListener('reset', function () {
+				setTimeout(syncRegions, 0);
+			});
+		}
+		var catInputs = this.el.querySelectorAll('.oli-sl-category, input[name="oli_sl_category[]"]');
+		if (settings.designPreset === 'godin') {
+			Array.prototype.forEach.call(catInputs, function (input) {
+				input.addEventListener('change', function () {
+					if (self.addressInput && self.addressInput.value) {
+						self.searchFromForm();
+					} else {
+						self.search(self.formSearchData());
+					}
+				});
+			});
+		}
+
 		var consentBtn = this.el.querySelector('.oli-sl-consent-btn');
 		if (consentBtn) {
 			consentBtn.addEventListener('click', function () {
@@ -430,8 +497,13 @@
 					self.hideAutocomplete();
 					return;
 				}
+				var seq = self.autoSeq || 0;
 				timer = setTimeout(function () {
 					request('oli_sl_autocomplete', { query: q }).then(function (json) {
+						// A search/selection may have closed the list while this request was in flight.
+						if (seq !== (self.autoSeq || 0)) {
+							return;
+						}
 						if (json && json.success) {
 							self.showAutocomplete(json.data || []);
 						}
@@ -461,10 +533,19 @@
 		if (this.searchMethod === 'name') {
 			data.name = data.address;
 		}
+		var countryEl = this.el.querySelector('.oli-sl-country-filter');
+		var regionEl = this.el.querySelector('.oli-sl-region-filter');
+		if (countryEl && countryEl.value) {
+			data.filter_country = countryEl.value;
+		}
+		if (regionEl && regionEl.value) {
+			data.filter_region = regionEl.value;
+		}
 		return data;
 	};
 
 	Locator.prototype.searchFromForm = function () {
+		this.hideAutocomplete();
 		var data = this.formSearchData();
 		if (this.origin && !data.address && this.searchMethod !== 'name') {
 			data.lat = this.origin.lat;
@@ -574,6 +655,7 @@
 	};
 
 	Locator.prototype.hideAutocomplete = function () {
+		this.autoSeq = (this.autoSeq || 0) + 1;
 		if (this.autoList) {
 			this.autoList.hidden = true;
 			this.autoList.innerHTML = '';
@@ -634,9 +716,17 @@
 		var startLng = this.origin && this.origin.lng != null ? this.origin.lng : settings.startLng;
 		this.map = window.L.map(this.mapEl, {
 			scrollWheelZoom: !!settings.scrollWheel,
-			zoomControl: !!settings.mapControls
+			zoomControl: !!settings.mapControls,
+			// Keep the view inside the world so a tall mobile map never shows grey bands past the poles.
+			maxBounds: [[-85.0511, -1e6], [85.0511, 1e6]],
+			maxBoundsViscosity: 1
 		}).setView([startLat, startLng], settings.startZoom);
 		window.L.tileLayer(tiles.url, { attribution: tiles.attribution }).addTo(this.map);
+		this.enforceCoverZoom();
+		var selfMap = this;
+		this.map.on('resize', function () {
+			selfMap.enforceCoverZoom();
+		});
 		if (settings.clustering && window.L.markerClusterGroup) {
 			this.cluster = window.L.markerClusterGroup({
 				maxClusterRadius: settings.clusterSize || 80,
@@ -652,6 +742,25 @@
 				}
 			});
 			this.map.addLayer(this.cluster);
+		}
+	};
+
+	/**
+	 * Raise the minimum zoom so the world is never smaller than the map container
+	 * (a tall, narrow mobile map otherwise shows grey bands above and below the tiles).
+	 */
+	Locator.prototype.enforceCoverZoom = function () {
+		if (!this.map || typeof this.map.getSize !== 'function') {
+			return;
+		}
+		var size = this.map.getSize();
+		if (!size || !size.x || !size.y) {
+			return;
+		}
+		var needed = Math.ceil(Math.log(Math.max(size.x, size.y) / 256) / Math.LN2);
+		needed = Math.max(0, Math.min(needed, 4));
+		if (this.map.getMinZoom() < needed) {
+			this.map.setMinZoom(needed);
 		}
 	};
 
@@ -762,13 +871,27 @@
 			bounds.extend(latlng);
 		});
 		if (settings.fitBounds && stores.length) {
+			this.enforceCoverZoom();
 			this.map.fitBounds(bounds.pad(0.15));
 		}
-		if (settings.drawRadius && radius && this.origin) {
+		if (settings.drawRadius && radius && this.origin && !this.radiusIsUnlimited(radius)) {
 			var meters = (settings.unit === 'mi' ? radius * 1609.34 : radius * 1000);
 			this.circle = window.L.circle([this.origin.lat, this.origin.lng], { radius: meters, color: settings.clusterColor || '#0073aa', fillOpacity: 0.05 });
 			this.circle.addTo(this.map);
 		}
+	};
+
+	/**
+	 * A very large radius (e.g. 20000 km, used as "no limit") draws a circle
+	 * covering the whole world; skip it.
+	 */
+	Locator.prototype.radiusIsUnlimited = function (radius) {
+		var r = parseFloat(radius);
+		if (isNaN(r)) {
+			return false;
+		}
+		var km = settings.unit === 'mi' ? r * 1.60934 : r;
+		return km >= 5000;
 	};
 
 	Locator.prototype.setGoogleMarkers = function (stores, radius) {
@@ -799,7 +922,7 @@
 		if (settings.fitBounds && stores.length) {
 			this.map.fitBounds(bounds);
 		}
-		if (settings.drawRadius && radius && this.origin) {
+		if (settings.drawRadius && radius && this.origin && !this.radiusIsUnlimited(radius)) {
 			var meters = settings.unit === 'mi' ? radius * 1609.34 : radius * 1000;
 			this.circle = new google.maps.Circle({
 				map: this.map,

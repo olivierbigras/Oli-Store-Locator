@@ -28,6 +28,8 @@ if ( '' === $placeholder ) {
 	$placeholder = ( 'name' === $search_method )
 		? oli_sl_get_label( 'label_store_name', __( 'Store name', 'oli-store-locator' ) )
 		: oli_sl_get_label( 'label_address', __( 'Address or ZIP', 'oli-store-locator' ) );
+} else {
+	$placeholder = apply_filters( 'oli_sl_label', $placeholder, 'name' === $search_method ? 'label_store_name' : 'label_address', $placeholder );
 }
 $prefill = isset( $_GET['oli_sl_address'] ) ? sanitize_text_field( wp_unslash( $_GET['oli_sl_address'] ) ) : ''; // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- public deep-link.
 if ( '' === $prefill && isset( $_GET['oli_sl_name'] ) ) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- public deep-link.
@@ -74,6 +76,15 @@ if ( $hide_list ) {
 if ( $hide_map ) {
 	$classes[] = 'oli-sl-hide-map';
 }
+if ( 'godin' === oli_sl_get_option( 'design_preset', '' ) ) {
+	$classes[] = 'oli-sl-preset-godin';
+}
+$show_country_filter = oli_sl_is_enabled( oli_sl_get_option( 'country_filter', '0' ) );
+$show_region_filter  = oli_sl_is_enabled( oli_sl_get_option( 'region_filter', '0' ) );
+$filter_values       = ( $show_country_filter || $show_region_filter ) ? Oli_SL_Dealer_Sheet::filter_values() : array(
+	'countries' => array(),
+	'regions'   => array(),
+);
 ?>
 <div id="<?php echo esc_attr( $instance ); ?>" class="<?php echo esc_attr( implode( ' ', $classes ) ); ?>" style="--oli-sl-map-height: <?php echo esc_attr( $map_height ); ?>; width: <?php echo esc_attr( $width ); ?>;"
 	data-search-method="<?php echo esc_attr( $search_method ); ?>"
@@ -155,6 +166,28 @@ if ( $hide_map ) {
 						</select>
 					</label>
 				<?php endif; ?>
+			<?php endif; ?>
+			<?php if ( $show_country_filter && ! empty( $filter_values['countries'] ) ) : ?>
+			<label class="oli-sl-field oli-sl-field-country">
+				<span><?php echo esc_html( oli_sl_get_label( 'label_country_filter', __( 'Country', 'oli-store-locator' ) ) ); ?></span>
+				<select name="oli_sl_country" class="oli-sl-country-filter">
+					<option value=""><?php echo esc_html( oli_sl_get_label( 'label_all_countries', 'All countries' ) ); ?></option>
+					<?php foreach ( $filter_values['countries'] as $country_value ) : ?>
+						<option value="<?php echo esc_attr( $country_value ); ?>"><?php echo esc_html( Oli_SL_Dealer_Sheet::country_label( $country_value ) ); ?></option>
+					<?php endforeach; ?>
+				</select>
+			</label>
+			<?php endif; ?>
+			<?php if ( $show_region_filter && ! empty( $filter_values['regions'] ) ) : ?>
+			<label class="oli-sl-field oli-sl-field-region">
+				<span><?php echo esc_html( oli_sl_get_label( 'label_region_filter', __( 'Province / State', 'oli-store-locator' ) ) ); ?></span>
+				<select name="oli_sl_region" class="oli-sl-region-filter">
+					<option value=""><?php echo esc_html( oli_sl_get_label( 'label_all_regions', 'All provinces / states' ) ); ?></option>
+					<?php foreach ( $filter_values['regions'] as $region_value ) : ?>
+						<option value="<?php echo esc_attr( $region_value['state'] ); ?>" data-country="<?php echo esc_attr( $region_value['country'] ); ?>"><?php echo esc_html( $region_value['state'] ); ?></option>
+					<?php endforeach; ?>
+				</select>
+			</label>
 			<?php endif; ?>
 			<div class="oli-sl-actions">
 				<button type="submit" class="oli-sl-search-btn"><?php echo esc_html( oli_sl_get_label( 'label_search', __( 'Search', 'oli-store-locator' ) ) ); ?></button>

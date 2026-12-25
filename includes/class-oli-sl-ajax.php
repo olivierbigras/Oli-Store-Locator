@@ -63,16 +63,21 @@ class Oli_SL_Ajax {
 			$lng = $geocoded['lng'];
 		}
 
+		$filter_country = isset( $_POST['filter_country'] ) ? sanitize_text_field( wp_unslash( $_POST['filter_country'] ) ) : '';
+		$filter_region  = isset( $_POST['filter_region'] ) ? sanitize_text_field( wp_unslash( $_POST['filter_region'] ) ) : '';
+
 		$results = Oli_SL_Search::search_stores(
 			array(
-				'lat'         => $lat,
-				'lng'         => $lng,
-				'radius'      => $radius,
-				'max_results' => $max_results,
-				'category'    => $category,
-				'name'        => $name ? $name : $address,
-				'search'      => $address ? $address : $name,
-				'country'     => $country,
+				'lat'            => $lat,
+				'lng'            => $lng,
+				'radius'         => $radius,
+				'max_results'    => $max_results,
+				'category'       => $category,
+				'name'           => $name ? $name : $address,
+				'search'         => $address ? $address : $name,
+				'country'        => $country,
+				'filter_country' => $filter_country,
+				'filter_region'  => $filter_region,
 			)
 		);
 

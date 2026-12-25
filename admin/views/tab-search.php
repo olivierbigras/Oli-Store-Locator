@@ -134,6 +134,13 @@ if ( ! defined( 'ABSPATH' ) ) {
 		</td>
 	</tr>
 	<tr>
+		<th scope="row"><?php esc_html_e( 'Country and region filters', 'oli-store-locator' ); ?></th>
+		<td>
+			<p><?php oli_sl_checkbox_field( 'country_filter', __( 'Show a country drop-down', 'oli-store-locator' ) ); ?></p>
+			<p><?php oli_sl_checkbox_field( 'region_filter', __( 'Show a province / state drop-down (limited to the selected country)', 'oli-store-locator' ) ); ?></p>
+		</td>
+	</tr>
+	<tr>
 		<th scope="row"><?php esc_html_e( 'Exclude locations from nearby countries?', 'oli-store-locator' ); ?></th>
 		<td>
 			<?php oli_sl_checkbox_field( 'enforce_borders', __( 'Returns only locations in the same country as the search.', 'oli-store-locator' ) ); ?>

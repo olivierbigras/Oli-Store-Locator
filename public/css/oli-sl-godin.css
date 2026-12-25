@@ -1,0 +1,274 @@
+/*
+ * Godin Guitars design preset for Oli Store Locator.
+ * Matches the godinguitars.com dealers page: white background, black text,
+ * Playfair Display for names, Space Grotesk / theme sans for UI, thin rules.
+ */
+
+.oli-sl-wrap.oli-sl-preset-godin {
+	--oli-sl-godin-ink: #111;
+	--oli-sl-godin-muted: #5c5c5c;
+	--oli-sl-godin-line: #dcdcdc;
+	--oli-sl-godin-soft: #f6f5f3;
+	color: var(--oli-sl-godin-ink);
+	font-family: 'Space Grotesk', 'Poppins', inherit;
+	max-width: 1280px;
+	margin: 0 auto 3rem;
+	padding: 0 0.25rem;
+}
+
+.oli-sl-preset-godin .oli-sl-search {
+	margin: 0 0 1.25rem;
+	padding: 1.25rem 0 1.5rem;
+	border-top: 1px solid var(--oli-sl-godin-line);
+	border-bottom: 1px solid var(--oli-sl-godin-line);
+}
+
+.oli-sl-preset-godin .oli-sl-search-row {
+	gap: 0.75rem 1rem;
+	align-items: flex-end;
+}
+
+.oli-sl-preset-godin .oli-sl-field {
+	min-width: 9rem;
+}
+
+.oli-sl-preset-godin .oli-sl-field > span,
+.oli-sl-preset-godin .oli-sl-categories legend {
+	font-size: 0.72rem;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+	color: var(--oli-sl-godin-muted);
+	font-weight: 500;
+}
+
+.oli-sl-preset-godin input[type="text"],
+.oli-sl-preset-godin select {
+	border: 1px solid var(--oli-sl-godin-ink);
+	border-radius: 0;
+	background: #fff;
+	color: var(--oli-sl-godin-ink);
+	padding: 0.7rem 0.85rem;
+	font-size: 0.95rem;
+	min-height: 46px;
+	box-shadow: none;
+}
+
+.oli-sl-preset-godin input[type="text"]:focus,
+.oli-sl-preset-godin select:focus,
+.oli-sl-preset-godin button:focus-visible,
+.oli-sl-preset-godin a:focus-visible,
+.oli-sl-preset-godin .oli-sl-result:focus-visible {
+	outline: 2px solid var(--oli-sl-godin-ink);
+	outline-offset: 2px;
+}
+
+.oli-sl-preset-godin .oli-sl-categories {
+	border: 0;
+	padding: 0;
+	margin: 0;
+	flex: 1 1 100%;
+	display: flex;
+	flex-direction: row;
+	flex-wrap: wrap;
+	justify-content: flex-start;
+	gap: 0.5rem;
+	align-items: center;
+}
+
+.oli-sl-preset-godin .oli-sl-categories legend {
+	float: left;
+	width: 100%;
+	margin-bottom: 0.35rem;
+}
+
+.oli-sl-preset-godin .oli-sl-categories label {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.4rem;
+	border: 1px solid var(--oli-sl-godin-ink);
+	padding: 0.4rem 0.9rem;
+	border-radius: 999px;
+	cursor: pointer;
+	font-size: 0.85rem;
+	letter-spacing: 0.04em;
+	background: #fff;
+	transition: background 0.15s ease, color 0.15s ease;
+	user-select: none;
+}
+
+.oli-sl-preset-godin .oli-sl-categories label:hover {
+	background: var(--oli-sl-godin-soft);
+}
+
+.oli-sl-preset-godin .oli-sl-categories label:has(input:checked) {
+	background: var(--oli-sl-godin-ink);
+	color: #fff;
+}
+
+.oli-sl-preset-godin .oli-sl-categories input {
+	position: absolute;
+	opacity: 0;
+	width: 1px;
+	height: 1px;
+}
+
+.oli-sl-preset-godin .oli-sl-categories label:has(input:focus-visible) {
+	outline: 2px solid var(--oli-sl-godin-ink);
+	outline-offset: 2px;
+}
+
+.oli-sl-preset-godin .oli-sl-actions {
+	gap: 0.5rem;
+}
+
+.oli-sl-preset-godin .oli-sl-search-btn,
+.oli-sl-preset-godin .oli-sl-locate-btn,
+.oli-sl-preset-godin .oli-sl-reset-btn {
+	border-radius: 0;
+	min-height: 46px;
+	padding: 0.7rem 1.4rem;
+	font-size: 0.8rem;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+	font-weight: 500;
+	border: 1px solid var(--oli-sl-godin-ink);
+}
+
+.oli-sl-preset-godin .oli-sl-search-btn {
+	background: var(--oli-sl-godin-ink);
+	color: #fff;
+}
+
+.oli-sl-preset-godin .oli-sl-locate-btn,
+.oli-sl-preset-godin .oli-sl-reset-btn {
+	background: #fff;
+	color: var(--oli-sl-godin-ink);
+}
+
+.oli-sl-preset-godin .oli-sl-search-btn:hover {
+	background: #333;
+}
+
+.oli-sl-preset-godin .oli-sl-locate-btn:hover,
+.oli-sl-preset-godin .oli-sl-reset-btn:hover {
+	background: var(--oli-sl-godin-soft);
+}
+
+.oli-sl-preset-godin .oli-sl-count {
+	font-size: 0.78rem;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+	color: var(--oli-sl-godin-muted);
+	margin: 0 0 0.75rem;
+}
+
+.oli-sl-preset-godin .oli-sl-body {
+	display: flex;
+	gap: 0;
+	border: 1px solid var(--oli-sl-godin-line);
+}
+
+.oli-sl-preset-godin .oli-sl-map {
+	filter: grayscale(0.35);
+}
+
+.oli-sl-preset-godin .oli-sl-results {
+	background: #fff;
+}
+
+.oli-sl-preset-godin.oli-sl-layout-left .oli-sl-results,
+.oli-sl-preset-godin.oli-sl-layout-right .oli-sl-results {
+	border-right: 1px solid var(--oli-sl-godin-line);
+}
+
+.oli-sl-preset-godin .oli-sl-result {
+	border-bottom: 1px solid var(--oli-sl-godin-line);
+	padding: 1rem 1.1rem;
+	font-size: 0.9rem;
+	line-height: 1.5;
+	color: #333;
+}
+
+.oli-sl-preset-godin .oli-sl-result:hover,
+.oli-sl-preset-godin .oli-sl-result.is-active {
+	background: var(--oli-sl-godin-soft);
+}
+
+.oli-sl-preset-godin .oli-sl-result h3,
+.oli-sl-preset-godin .oli-sl-infowindow h3 {
+	font-family: 'Playfair Display', ui-serif, Georgia, serif;
+	font-style: italic;
+	font-weight: 400;
+	font-size: 1.2rem;
+	color: #000;
+	margin: 0 0 0.25rem;
+	text-transform: none;
+}
+
+.oli-sl-preset-godin .oli-sl-result-distance {
+	font-size: 0.75rem;
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+	color: var(--oli-sl-godin-muted);
+}
+
+.oli-sl-preset-godin .oli-sl-result a,
+.oli-sl-preset-godin .oli-sl-infowindow a {
+	color: #000;
+	text-decoration: underline;
+	text-underline-offset: 2px;
+}
+
+.oli-sl-preset-godin .oli-sl-directions {
+	background: transparent;
+	color: #000;
+	padding: 0;
+	border-radius: 0;
+	text-decoration: underline;
+}
+
+.oli-sl-preset-godin .oli-sl-status {
+	padding: 1.25rem;
+	color: var(--oli-sl-godin-muted);
+}
+
+.oli-sl-preset-godin .marker-cluster-small,
+.oli-sl-preset-godin .marker-cluster-medium,
+.oli-sl-preset-godin .marker-cluster-large {
+	background-color: rgba(17, 17, 17, 0.18);
+}
+
+.oli-sl-preset-godin .marker-cluster div {
+	background-color: #111;
+	color: #fff;
+	font-family: 'Space Grotesk', sans-serif;
+}
+
+@media (max-width: 782px) {
+	.oli-sl-preset-godin .oli-sl-field {
+		flex: 1 1 100%;
+	}
+
+	.oli-sl-preset-godin .oli-sl-actions {
+		width: 100%;
+	}
+
+	.oli-sl-preset-godin .oli-sl-actions button {
+		flex: 1 1 auto;
+	}
+
+	.oli-sl-preset-godin .oli-sl-body {
+		flex-direction: column;
+	}
+
+	.oli-sl-preset-godin .oli-sl-map {
+		height: 360px !important;
+	}
+
+	.oli-sl-preset-godin .oli-sl-results {
+		max-height: 520px;
+		overflow: auto;
+		border-right: 0;
+		border-top: 1px solid var(--oli-sl-godin-line);
+	}
+}

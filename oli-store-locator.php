@@ -3,7 +3,7 @@
  * Plugin Name: Oli Store Locator
  * Plugin URI: https://github.com/olivierbigras/Oli-Store-Locator
  * Description: A powerful and fully customizable store locator with Google Maps/Leaflet, Google Sheets sync, and extensive design options.
- * Version: 0.2.4
+ * Version: 0.3.0
  * Author: Olivier Bigras
  * Author URI: https://olivierbigras.com/
  * License: GPL-2.0+
@@ -11,7 +11,6 @@
  * Text Domain: oli-store-locator
  * Domain Path: /languages
  * Requires at least: 6.5
- * Tested up to: 7.1
  * Requires PHP: 7.4
  *
  * @package Oli_Store_Locator
@@ -22,7 +21,7 @@ if ( ! defined( 'WPINC' ) ) {
 	die;
 }
 
-define( 'OLI_SL_VERSION', '0.2.4' );
+define( 'OLI_SL_VERSION', '0.3.0' );
 define( 'OLI_SL_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'OLI_SL_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
 define( 'OLI_SL_PLUGIN_BASENAME', plugin_basename( __FILE__ ) );
