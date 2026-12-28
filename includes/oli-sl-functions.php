@@ -211,6 +211,25 @@ if ( ! function_exists( 'oli_sl_get_option' ) ) {
 	}
 }
 
+if ( ! function_exists( 'oli_sl_design_preset' ) ) {
+	/**
+	 * Current design preset, normalized.
+	 *
+	 * The minimal black-and-white preset used to be stored under a legacy key;
+	 * sites that saved that key keep the same preset.
+	 *
+	 * @return string '' (default) or 'minimal'.
+	 */
+	function oli_sl_design_preset() {
+		$preset = (string) oli_sl_get_option( 'design_preset', '' );
+		// Legacy key kept for backward compatibility with existing installs.
+		if ( 'godin' === $preset ) {
+			return 'minimal';
+		}
+		return $preset;
+	}
+}
+
 if ( ! function_exists( 'oli_sl_update_option' ) ) {
 	/**
 	 * Update a single key inside oli_sl_options.
@@ -406,7 +425,7 @@ function oli_sl_frontend_config() {
 		'mapStylePreset'      => oli_sl_get_option( 'map_style_preset', 'default' ),
 		'mapStyleJson'        => oli_sl_get_option( 'map_style_json', '' ),
 		'leafletTiles'        => oli_sl_get_option( 'leaflet_tiles', 'osm' ),
-		'designPreset'        => oli_sl_get_option( 'design_preset', '' ),
+		'designPreset'        => oli_sl_design_preset(),
 		'leafletCustomUrl'    => oli_sl_get_option( 'leaflet_custom_url', '' ),
 		'googleLoadTimeout'   => 8000,
 		'leafletAssets'       => oli_sl_leaflet_fallback_assets(),

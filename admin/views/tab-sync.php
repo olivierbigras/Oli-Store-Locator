@@ -94,8 +94,8 @@ $message     = is_array( $results ) && ! empty( $results['message'] ) ? $results
 		<tr>
 			<th scope="row"><?php esc_html_e( 'Dealer sheet compatibility', 'oli-store-locator' ); ?></th>
 			<td>
-				<?php oli_sl_checkbox_field( 'dealer_sheet_compat', __( 'Treat the sheet as a dealer list (Godin “Master Dealers” / StorePoint export)', 'oli-store-locator' ) ); ?>
-				<p class="description"><?php esc_html_e( 'Comma-separated brands in the tags column and brand columns (Godin, Seagull, Norman, A&L, S&P…) become the category filter. Email, rep and customer number columns are never imported. Countries (CA, USA…) and websites are normalized, and identical duplicate rows are merged.', 'oli-store-locator' ); ?></p>
+				<?php oli_sl_checkbox_field( 'dealer_sheet_compat', __( 'Treat the sheet as a dealer list (StorePoint-style export with brand columns)', 'oli-store-locator' ) ); ?>
+				<p class="description"><?php esc_html_e( 'Comma-separated brands in the tags column and brand columns (one column per brand, marked with the brand name) become the category filter. Email, rep and customer number columns are never imported. Countries (CA, USA…) and websites are normalized, and identical duplicate rows are merged.', 'oli-store-locator' ); ?></p>
 			</td>
 		</tr>
 	</table>

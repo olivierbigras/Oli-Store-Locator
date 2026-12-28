@@ -25,7 +25,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 		<td>
 			<select id="oli-sl-design-preset" name="oli_sl_options[design_preset]">
 				<option value="" <?php selected( oli_sl_get_option( 'design_preset' ), '' ); ?>><?php esc_html_e( 'Default', 'oli-store-locator' ); ?></option>
-				<option value="godin" <?php selected( oli_sl_get_option( 'design_preset' ), 'godin' ); ?>><?php esc_html_e( 'Godin Guitars (minimal, black & white)', 'oli-store-locator' ); ?></option>
+				<option value="minimal" <?php selected( oli_sl_design_preset(), 'minimal' ); ?>><?php esc_html_e( 'Minimal (black & white, dealer directory)', 'oli-store-locator' ); ?></option>
 			</select>
 		</td>
 	</tr>

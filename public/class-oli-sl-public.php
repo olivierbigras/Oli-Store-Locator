@@ -107,10 +107,10 @@ class Oli_SL_Public {
 		$provider = oli_sl_effective_map_provider();
 
 		wp_enqueue_style( 'oli-sl-public' );
-		if ( 'godin' === oli_sl_get_option( 'design_preset', '' ) ) {
+		if ( 'minimal' === oli_sl_design_preset() ) {
 			wp_enqueue_style(
-				'oli-sl-godin',
-				OLI_SL_PLUGIN_URL . 'public/css/oli-sl-godin.css',
+				'oli-sl-preset-minimal',
+				OLI_SL_PLUGIN_URL . 'public/css/oli-sl-preset-minimal.css',
 				array( 'oli-sl-public' ),
 				OLI_SL_VERSION
 			);

@@ -3,10 +3,10 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Oli Store Locator 0.2.3\n"
-"Report-Msgid-Bugs-To: https://github.com/olivierbigras/Oli-Store-Locator\n"
-"POT-Creation-Date: 2026-10-20 00:00+0000\n"
-"PO-Revision-Date: 2026-10-20 00:00+0000\n"
+"Project-Id-Version: Oli Store Locator 0.3.3\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/oli-store-locator\n"
+"POT-Creation-Date: 2026-12-28T00:46:09+00:00\n"
+"PO-Revision-Date: 2026-12-27 20:00-0500\n"
 "Last-Translator: Olivier Bigras\n"
 "Language-Team: French\n"
 "Language: fr_FR\n"
@@ -16,173 +16,191 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Domain: oli-store-locator\n"
 
-msgid "Stores"
-msgstr "Magasins"
+msgid "Oli Store Locator"
+msgstr "Oli Store Locator"
 
-msgid "Store"
-msgstr "Magasin"
+msgid "https://github.com/olivierbigras/Oli-Store-Locator"
+msgstr "https://github.com/olivierbigras/Oli-Store-Locator"
 
-msgid "Add New Store"
-msgstr "Ajouter un magasin"
+msgid "A powerful and fully customizable store locator with Google Maps/Leaflet, Google Sheets sync, and extensive design options."
+msgstr "Un localisateur de magasins puissant et entièrement personnalisable avec Google Maps/Leaflet, la synchronisation Google Sheets et de nombreuses options d’apparence."
 
-msgid "All Stores"
-msgstr "Tous les magasins"
+msgid "Olivier Bigras"
+msgstr "Olivier Bigras"
 
-msgid "Search Stores"
-msgstr "Rechercher des magasins"
-
-msgid "Store Categories"
-msgstr "Catégories de magasin"
-
-msgid "Store Tags"
-msgstr "Étiquettes de magasin"
-
-msgid "Search"
-msgstr "Rechercher"
-
-msgid "Address or ZIP"
-msgstr "Adresse ou code postal"
-
-msgid "Radius"
-msgstr "Rayon"
-
-msgid "Results"
-msgstr "Résultats"
-
-msgid "Category"
-msgstr "Catégorie"
-
-msgid "Use my location"
-msgstr "Utiliser ma position"
-
-msgid "Reset"
-msgstr "Réinitialiser"
-
-msgid "Directions"
-msgstr "Itinéraire"
-
-msgid "No stores found."
-msgstr "Aucun magasin trouvé."
-
-msgid "Phone"
-msgstr "Téléphone"
-
-msgid "Hours"
-msgstr "Heures d’ouverture"
-
-msgid "Website"
-msgstr "Site web"
-
-msgid "More details"
-msgstr "Plus de détails"
+msgid "https://olivierbigras.com/"
+msgstr "https://olivierbigras.com/"
 
 msgid "Looking up coordinates…"
 msgstr "Recherche des coordonnées…"
 
-msgid "Store Locator Settings"
-msgstr "Réglages du localisateur"
+msgid "Syncing…"
+msgstr "Synchronisation…"
+
+msgid "Detecting columns…"
+msgstr "Détection des colonnes…"
+
+msgid "Columns detected. The sheet CSV is valid."
+msgstr "Colonnes détectées. Le CSV de la feuille est valide."
+
+msgid "Import finished. Created: %1$d, updated: %2$d, skipped: %3$d."
+msgstr "Import terminé. Créés : %1$d, mis à jour : %2$d, ignorés : %3$d."
+
+msgid "Google Sheets sync paused."
+msgstr "Synchronisation Google Sheets en pause."
+
+msgid "Google Sheets sync resumed."
+msgstr "Synchronisation Google Sheets reprise."
+
+msgid "Search cache cleared."
+msgstr "Cache de recherche vidé."
+
+msgid "Geocode cache cleared."
+msgstr "Cache de géocodage vidé."
+
+msgid "Geocoded %d stores."
+msgstr "%d magasins géocodés."
+
+msgid "Please choose a JSON settings file."
+msgstr "Veuillez choisir un fichier JSON de réglages."
+
+msgid "The settings file is not valid JSON."
+msgstr "Le fichier de réglages n’est pas un JSON valide."
+
+msgid "Settings imported."
+msgstr "Réglages importés."
+
+msgid "Google Sheets sync removed."
+msgstr "Synchronisation Google Sheets supprimée."
+
+msgid "Sync Now finished."
+msgstr "« Synchroniser maintenant » terminé."
+
+msgid "Oli Store Locator: Google Maps is selected but no API key is set. The public map uses Leaflet until you add a key under Stores → Settings → API."
+msgstr "Oli Store Locator : Google Maps est sélectionné, mais aucune clé API n’est définie. La carte publique utilise Leaflet jusqu’à ce que vous ajoutiez une clé sous Magasins → Réglages → API."
+
+msgid "Address"
+msgstr "Adresse"
+
+msgid "Coordinates"
+msgstr "Coordonnées"
+
+msgid "Featured"
+msgstr "En vedette"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "Not geocoded"
+msgstr "Non géocodé"
+
+msgid "Permission denied."
+msgstr "Permission refusée."
+
+msgid "Address is required."
+msgstr "L’adresse est obligatoire."
+
+msgid "The Google Sheet URL was not saved. Use a https://docs.google.com/spreadsheets/d/… link or a published CSV export URL."
+msgstr "L’URL Google Sheets n’a pas été enregistrée. Utilisez un lien https://docs.google.com/spreadsheets/d/… ou une URL d’export CSV publié."
+
+msgid "Stores"
+msgstr "Magasins"
 
 msgid "Settings"
 msgstr "Réglages"
 
-msgid "Map provider"
-msgstr "Fournisseur de carte"
+msgid "Sync failed."
+msgstr "La synchro a échoué."
 
-msgid "OpenStreetMap / Leaflet (free)"
-msgstr "OpenStreetMap / Leaflet (gratuit)"
+msgid "Sync finished. Created: %1$d, updated: %2$d, deleted: %3$d, skipped: %4$d."
+msgstr "Synchro terminée. Créés : %1$d, mis à jour : %2$d, supprimés : %3$d, ignorés : %4$d."
 
-msgid "Google Maps"
-msgstr "Google Maps"
+msgid "Store Details"
+msgstr "Détails du magasin"
 
-msgid "Geocoding provider"
-msgstr "Fournisseur de géocodage"
+msgid "Address line 2"
+msgstr "Adresse (ligne 2)"
 
-msgid "Kilometers"
-msgstr "Kilomètres"
+msgid "City"
+msgstr "Ville"
 
-msgid "Miles"
-msgstr "Milles"
+msgid "Province / State"
+msgstr "Province / État"
 
-msgid "Google Sheets link"
-msgstr "Lien Google Sheets"
+msgid "Postal / ZIP code"
+msgstr "Code postal"
 
-msgid "Sync Now"
-msgstr "Synchroniser maintenant"
+msgid "Country"
+msgstr "Pays"
 
-msgid "Save & Start Sync"
-msgstr "Enregistrer et lancer la synchro"
+msgid "Phone"
+msgstr "Téléphone"
 
-msgid "Remove Sync"
-msgstr "Supprimer la synchro"
+msgid "Fax"
+msgstr "Télécopieur"
 
-msgid "Active"
-msgstr "Actif"
+msgid "Email"
+msgstr "Courriel"
 
-msgid "Paused"
-msgstr "En pause"
+msgid "Website URL"
+msgstr "URL du site"
 
-msgid "Inactive"
-msgstr "Inactif"
+msgid "Image URL"
+msgstr "URL de l’image"
 
-msgid "All up to date"
-msgstr "Tout est à jour"
+msgid "Short description"
+msgstr "Courte description"
 
-msgid "Every 5 minutes"
-msgstr "Toutes les 5 minutes"
+msgid "Show first in results?"
+msgstr "Afficher en premier dans les résultats ?"
 
-msgid "Every 15 minutes"
-msgstr "Toutes les 15 minutes"
+msgid "Opening hours"
+msgstr "Heures d’ouverture"
 
-msgid "Hourly"
-msgstr "Toutes les heures"
+msgid "Day"
+msgstr "Jour"
 
-msgid "Daily"
-msgstr "Quotidien"
+msgid "Open"
+msgstr "Ouvert"
 
-msgid "Export stores"
-msgstr "Exporter les magasins"
+msgid "Close"
+msgstr "Fermeture"
 
-msgid "Import stores"
-msgstr "Importer des magasins"
+msgid "Closed"
+msgstr "Fermé"
 
-msgid "Download CSV"
-msgstr "Télécharger le CSV"
+msgid "A text version is also stored for templates and CSV export."
+msgstr "Une version texte est aussi enregistrée pour les gabarits et l’export CSV."
 
-msgid "Import CSV"
-msgstr "Importer le CSV"
+msgid "Latitude"
+msgstr "Latitude"
 
-msgid "Sorry, you are not allowed to geocode addresses."
-msgstr "Désolé, vous n’êtes pas autorisé à géocoder des adresses."
+msgid "Longitude"
+msgstr "Longitude"
 
-msgid "Too many geocoding requests. Please try again in a minute."
-msgstr "Trop de requêtes de géocodage. Réessayez dans une minute."
+msgid "Manual lat/lng override (do not auto-geocode this store)"
+msgstr "Saisie manuelle lat/lng (ne pas géocoder automatiquement ce magasin)"
 
-msgid "The geocoding service is busy. Please try again shortly."
-msgstr "Le service de géocodage est occupé. Réessayez sous peu."
+msgid "Lookup coordinates from address"
+msgstr "Trouver les coordonnées à partir de l’adresse"
 
-msgid "The CSV file could not be uploaded."
-msgstr "Le fichier CSV n’a pas pu être téléversé."
+msgid "%s: Closed"
+msgstr "%s : Fermé"
 
-msgid "The uploaded file is not valid."
-msgstr "Le fichier téléversé n’est pas valide."
+msgid "%1$s: %2$s – %3$s"
+msgstr "%1$s : %2$s – %3$s"
 
-msgid "The CSV file is too large."
-msgstr "Le fichier CSV est trop volumineux."
-
-msgid "Only CSV or TXT files are allowed."
-msgstr "Seuls les fichiers CSV ou TXT sont autorisés."
-
-msgid "The URL is not an allowed Google Sheets host."
-msgstr "L’URL n’appartient pas à un hôte Google Sheets autorisé."
-
-msgid "Limit Nominatim to 1 request per second (required by OpenStreetMap usage policy)"
-msgstr "Limiter Nominatim à 1 requête par seconde (exigé par la politique d’utilisation d’OpenStreetMap)"
-
-msgid "OpenStreetMap"
-msgstr "OpenStreetMap"
+msgid "Invalid coordinates were cleared; the store is not geolocated."
+msgstr "Les coordonnées invalides ont été effacées ; le magasin n’est pas géolocalisé."
 
 msgid "API"
 msgstr "API"
+
+msgid "Search"
+msgstr "Rechercher"
+
+msgid "Map"
+msgstr "Carte"
 
 msgid "User Experience"
 msgstr "Expérience utilisateur"
@@ -196,35 +214,677 @@ msgstr "Éditeur de magasin"
 msgid "Local Pages"
 msgstr "Pages locales"
 
+msgid "Labels"
+msgstr "Libellés"
+
 msgid "Tools"
 msgstr "Outils"
 
 msgid "Design"
 msgstr "Apparence"
 
+msgid "Import / Export"
+msgstr "Import / Export"
+
+msgid "Google Sheets"
+msgstr "Google Sheets"
+
+msgid "Store Locator Settings"
+msgstr "Réglages du localisateur"
+
+msgid "Custom map style JSON is invalid and was kept as entered. Fix it to apply custom styles."
+msgstr "Le JSON de style de carte est invalide et a été conservé tel quel. Corrigez-le pour appliquer les styles."
+
 msgid "Map service"
 msgstr "Service de carte"
+
+msgid "OpenStreetMap (free, no API key)"
+msgstr "OpenStreetMap (gratuit, sans clé API)"
+
+msgid "Google Maps"
+msgstr "Google Maps"
+
+msgid "OpenStreetMap uses Leaflet tiles. Google Maps needs a browser key for the JavaScript API."
+msgstr "OpenStreetMap utilise des tuiles Leaflet. Google Maps exige une clé navigateur pour l’API JavaScript."
+
+msgid "Server geocoder"
+msgstr "Géocodeur serveur"
+
+msgid "Nominatim (OpenStreetMap, rate limited)"
+msgstr "Nominatim (OpenStreetMap, débit limité)"
+
+msgid "Google Geocoding API"
+msgstr "API de géocodage Google"
+
+msgid "A request to the selected geocoding service is made when a new location is created and no coordinates are provided."
+msgstr "Une requête au service de géocodage choisi est envoyée lorsqu’un nouveau magasin est créé sans coordonnées."
+
+msgid "Browser key"
+msgstr "Clé navigateur"
+
+msgid "A browser key allows you to monitor the usage of the Google Maps JavaScript API. Required for Google Maps."
+msgstr "Une clé navigateur permet de surveiller l’usage de l’API JavaScript Google Maps. Obligatoire pour Google Maps."
+
+msgid "Server key"
+msgstr "Clé serveur"
+
+msgid "A server key allows you to monitor the usage of the Google Maps Geocoding API. Required for Google Maps geocoding. Falls back to the browser key if empty."
+msgstr "Une clé serveur permet de surveiller l’usage de l’API de géocodage Google Maps. Obligatoire pour le géocodage Google. La clé navigateur est utilisée si ce champ est vide."
+
+msgid "API response language"
+msgstr "Langue des réponses API"
+
+msgid "By default the API will attempt to load the most appropriate language based on the users location or browser settings."
+msgstr "Par défaut, l’API tente de charger la langue la plus appropriée selon la position ou le navigateur de l’utilisateur."
+
+msgid "Country filtering"
+msgstr "Filtrage par pays"
+
+msgid "Bias results (soft)"
+msgstr "Biaiser les résultats (souple)"
+
+msgid "Restrict results (hard)"
+msgstr "Restreindre les résultats (strict)"
+
+msgid "Bias (soft) favors a single country but still returns matches everywhere. Restrict (hard) limits the results to the selected countries."
+msgstr "Le biais (souple) favorise un pays sans exclure les autres. La restriction (stricte) limite les résultats aux pays choisis."
+
+msgid "Bias country"
+msgstr "Pays favorisé"
+
+msgid "Prefers results from the selected country when a search is ambiguous, but never excludes results elsewhere."
+msgstr "Favorise les résultats du pays choisi en cas d’ambiguïté, sans exclure les autres."
+
+msgid "Restrict countries"
+msgstr "Restreindre les pays"
+
+msgid "Comma-separated country names used when country filtering is set to restrict."
+msgstr "Noms de pays séparés par des virgules, utilisés lorsque le filtrage est en mode restriction."
+
+msgid "Nominatim rate limit"
+msgstr "Limite de débit Nominatim"
+
+msgid "Limit Nominatim to 1 request per second (required by OpenStreetMap usage policy)"
+msgstr "Limiter Nominatim à 1 requête par seconde (exigé par la politique d’utilisation d’OpenStreetMap)"
+
+msgid "List layout"
+msgstr "Disposition de la liste"
+
+msgid "Below map"
+msgstr "Sous la carte"
+
+msgid "Beside map (list left)"
+msgstr "À côté de la carte (liste à gauche)"
+
+msgid "Beside map (list right)"
+msgstr "À côté de la carte (liste à droite)"
+
+msgid "Design preset"
+msgstr "Préréglage d’apparence"
+
+msgid "Default"
+msgstr "Par défaut"
+
+msgid "Minimal (black & white, dealer directory)"
+msgstr "Minimal (noir et blanc, répertoire de détaillants)"
+
+msgid "Mobile layout"
+msgstr "Disposition mobile"
+
+msgid "Map then list"
+msgstr "Carte puis liste"
+
+msgid "List then map"
+msgstr "Liste puis carte"
+
+msgid "Map size"
+msgstr "Taille de la carte"
+
+msgid "Height (px)"
+msgstr "Hauteur (px)"
+
+msgid "Width"
+msgstr "Largeur"
+
+msgid "Colors"
+msgstr "Couleurs"
+
+msgid "Primary"
+msgstr "Principale"
+
+msgid "Buttons"
+msgstr "Boutons"
+
+msgid "Button text"
+msgstr "Texte des boutons"
+
+msgid "Text"
+msgstr "Texte"
+
+msgid "List hover"
+msgstr "Survol de la liste"
+
+msgid "Fonts inherit from the active theme."
+msgstr "Les polices sont héritées du thème actif."
+
+msgid "Info window style"
+msgstr "Style de l’infobulle"
+
+msgid "Background"
+msgstr "Arrière-plan"
+
+msgid "Corner radius (px)"
+msgstr "Rayon des coins (px)"
+
+msgid "Drop shadow"
+msgstr "Ombre portée"
+
+msgid "List template"
+msgstr "Gabarit de liste"
+
+msgid "Optional HTML with {{title}}, {{address}}, {{city}}, {{phone}}, {{hours}}, {{distance}}, {{url}}, {{permalink}}, {{status}} placeholders. Leave blank for the default list."
+msgstr "HTML facultatif avec les espaces {{title}}, {{address}}, {{city}}, {{phone}}, {{hours}}, {{distance}}, {{url}}, {{permalink}}, {{status}}. Laissez vide pour la liste par défaut."
+
+msgid "Info window template"
+msgstr "Gabarit de l’infobulle"
+
+msgid "Custom CSS"
+msgstr "CSS personnalisé"
+
+msgid "Live preview"
+msgstr "Aperçu en direct"
+
+msgid "Map preview"
+msgstr "Aperçu de la carte"
+
+msgid "Sample store result"
+msgstr "Exemple de résultat"
+
+msgid "Another store"
+msgstr "Autre magasin"
+
+msgid "Default country"
+msgstr "Pays par défaut"
+
+msgid "Map type for the location preview"
+msgstr "Type de carte pour l’aperçu du magasin"
+
+msgid "Hide the opening hours?"
+msgstr "Masquer les heures d’ouverture ?"
+
+msgid "Opening hours input type"
+msgstr "Type de saisie des heures d’ouverture"
+
+msgid "Textarea"
+msgstr "Zone de texte"
+
+msgid "Dropdowns (recommended)"
+msgstr "Listes déroulantes (recommandé)"
+
+msgid "The default opening hours"
+msgstr "Heures d’ouverture par défaut"
+
+msgid "The default country and opening hours are only used when a new store is created. So changing the default values will have no effect on existing store locations."
+msgstr "Le pays et les heures par défaut ne s’appliquent qu’à un nouveau magasin. Les modifier n’affecte pas les magasins existants."
+
+msgid "Hidden editor fields"
+msgstr "Champs masqués dans l’éditeur"
+
+msgid "Hide the phone field"
+msgstr "Masquer le champ téléphone"
+
+msgid "Hide the fax field"
+msgstr "Masquer le champ télécopieur"
+
+msgid "Hide the email field"
+msgstr "Masquer le champ courriel"
+
+msgid "Hide the website field"
+msgstr "Masquer le champ site web"
+
+msgid "Export stores"
+msgstr "Exporter les magasins"
+
+msgid "Download CSV"
+msgstr "Télécharger le CSV"
+
+msgid "Import stores"
+msgstr "Importer des magasins"
+
+msgid "Columns are auto-detected (Name, Address, City, Province/State, Postal code, Country, Phone, Email, Website, Hours, Category, Lat, Lng, Description, Image, ID). Existing stores are matched by ID when present."
+msgstr "Les colonnes sont détectées automatiquement (nom, adresse, ville, province/État, code postal, pays, téléphone, courriel, site, heures, catégorie, lat, lng, description, image, ID). Les magasins existants sont appariés par ID s’il est présent."
+
+msgid "Import CSV"
+msgstr "Importer le CSV"
+
+msgid "Override frontend strings. Leave blank to use the translated defaults. If WPML, or a plugin using the WPML API is active, the labels below are the source text."
+msgstr "Remplacer les textes du front. Laissez vide pour les traductions par défaut. Si WPML (ou un plugin compatible) est actif, les libellés ci-dessous sont le texte source."
+
+msgid "Create landing pages?"
+msgstr "Créer des pages d’atterrissage ?"
+
+msgid "Enable public single store pages"
+msgstr "Activer les pages publiques de magasin"
+
+msgid "Enabling this option will create single pages for all store locations. Copy templates/single-store.php to yourtheme/oli-store-locator/ to customize the landing page."
+msgstr "Cette option crée une page pour chaque magasin. Copiez templates/single-store.php vers yourtheme/oli-store-locator/ pour personnaliser la page."
+
+msgid "Remove the front base from the permalink structure?"
+msgstr "Retirer la base d’articles de la structure de permalien ?"
+
+msgid "If a front base is set (for example /blog/), enabling this option will remove it from the store locator permalinks."
+msgstr "Si une base d’articles est définie (par ex. /blog/), cette option la retire des permaliens du localisateur."
+
+msgid "Store slug"
+msgstr "Identifiant d’URL du magasin"
+
+msgid "Category in permalinks"
+msgstr "Catégorie dans les permaliens"
+
+msgid "Include the store category in the permalink when possible."
+msgstr "Inclure la catégorie du magasin dans le permalien lorsque c’est possible."
+
+msgid "Silver"
+msgstr "Argent"
+
+msgid "Retro"
+msgstr "Rétro"
+
+msgid "Dark"
+msgstr "Sombre"
+
+msgid "Night"
+msgstr "Nuit"
+
+msgid "Aubergine"
+msgstr "Aubergine"
+
+msgid "Custom JSON"
+msgstr "JSON personnalisé"
+
+msgid "Start location"
+msgstr "Point de départ"
+
+msgid "Where the map opens before a search. Featured stores still appear above other results."
+msgstr "Où s’ouvre la carte avant une recherche. Les magasins en vedette restent en tête des résultats."
+
+msgid "Initial zoom level"
+msgstr "Niveau de zoom initial"
+
+msgid "Max auto zoom level"
+msgstr "Niveau de zoom auto maximal"
+
+msgid "Map type"
+msgstr "Type de carte"
+
+msgid "Load locations on page load"
+msgstr "Charger les magasins au chargement de la page"
+
+msgid "Search around start location on page load"
+msgstr "Rechercher autour du point de départ au chargement"
+
+msgid "Controls"
+msgstr "Contrôles"
+
+msgid "Scroll wheel zoom"
+msgstr "Zoom à la molette"
+
+msgid "Map controls (zoom, pan)"
+msgstr "Contrôles de la carte (zoom, déplacement)"
+
+msgid "Street View control (Google)"
+msgstr "Contrôle Street View (Google)"
+
+msgid "Fit map to results"
+msgstr "Ajuster la carte aux résultats"
+
+msgid "Draw search radius circle"
+msgstr "Dessiner le cercle du rayon de recherche"
+
+msgid "Google map style"
+msgstr "Style de carte Google"
+
+msgid "Leaflet tiles"
+msgstr "Tuiles Leaflet"
+
+msgid "Custom URL template"
+msgstr "Gabarit d’URL personnalisé"
+
+msgid "The stored tile key for OpenStreetMap remains “osm”."
+msgstr "La clé de tuile enregistrée pour OpenStreetMap reste « osm »."
+
+msgid "Pick a default marker, or upload your own image. Category markers override the default when a store belongs to that category."
+msgstr "Choisissez un marqueur par défaut ou téléversez une image. Les icônes de catégorie remplacent le défaut."
+
+msgid "Default marker icon"
+msgstr "Icône de marqueur par défaut"
+
+msgid "Upload"
+msgstr "Téléverser"
+
+msgid "Hide the start marker?"
+msgstr "Masquer le marqueur de départ ?"
+
+msgid "Show start marker on top of store markers?"
+msgstr "Afficher le marqueur de départ au-dessus des magasins ?"
+
+msgid "When enabled, the start marker will always appear above store markers on the map, even when they overlap."
+msgstr "Si activé, le marqueur de départ reste au-dessus des magasins, même en cas de chevauchement."
+
+msgid "Enable marker clusters?"
+msgstr "Activer le regroupement des marqueurs ?"
+
+msgid "Recommended for maps with a large amount of markers."
+msgstr "Recommandé pour les cartes avec beaucoup de marqueurs."
+
+msgid "Exclude the start marker from the marker cluster?"
+msgstr "Exclure le marqueur de départ du regroupement ?"
+
+msgid "Max zoom level"
+msgstr "Niveau de zoom maximal"
+
+msgid "If this zoom level is reached or exceeded, all markers are moved out of the marker cluster and shown as individual markers."
+msgstr "Lorsque ce niveau de zoom est atteint, les marqueurs quittent le regroupement et s’affichent individuellement."
+
+msgid "Cluster size"
+msgstr "Taille des regroupements"
+
+msgid "This pixel value determines how close markers need to be to each other to be grouped into a cluster. A larger number will result in a lower amount of clusters."
+msgstr "Cette valeur en pixels détermine la proximité requise pour regrouper les marqueurs. Un nombre plus élevé produit moins de groupes."
+
+msgid "Cluster colors"
+msgstr "Couleurs des regroupements"
+
+msgid "Low density color"
+msgstr "Couleur de faible densité"
+
+msgid "Label color"
+msgstr "Couleur de l’étiquette"
+
+msgid "Featured store color"
+msgstr "Couleur des magasins en vedette"
+
+msgid "Used for stores marked “Show first in results?” in the store editor."
+msgstr "Utilisé pour les magasins marqués « Afficher en premier dans les résultats ? » dans l’éditeur."
 
 msgid "Search method"
 msgstr "Méthode de recherche"
 
-msgid "Show first in results?"
-msgstr "Afficher en premier dans les résultats ?"
+msgid "Geocode API (default)"
+msgstr "API de géocodage (par défaut)"
+
+msgid "Name search (post / location name)"
+msgstr "Recherche par nom (titre du magasin)"
+
+msgid "Placeholder for the search field"
+msgstr "Texte indicatif du champ de recherche"
+
+msgid "Attempt to auto-locate the user"
+msgstr "Tenter de localiser automatiquement l’utilisateur"
+
+msgid "Offer “Use my location” (HTML5 geolocation)"
+msgstr "Proposer « Utiliser ma position » (géolocalisation HTML5)"
+
+msgid "A HTTPS connection is required before the Geolocation API can access the user’s location. This option is ignored for a store locator that sets its own start point in the shortcode or block."
+msgstr "Une connexion HTTPS est requise pour que l’API de géolocalisation accède à la position de l’utilisateur. Cette option est ignorée si le localisateur définit son propre point de départ dans le shortcode ou le bloc."
+
+msgid "Enable autocomplete?"
+msgstr "Activer l’autocomplétion ?"
+
+msgid "Address / ZIP autocomplete"
+msgstr "Autocomplétion adresse / code postal"
+
+msgid "Automatically start a search when an autocomplete value is selected?"
+msgstr "Lancer automatiquement une recherche lorsqu’une suggestion d’autocomplétion est choisie ?"
+
+msgid "Force zip code only search"
+msgstr "Forcer la recherche par code postal seulement"
+
+msgid "Treat the search field as a postal / ZIP code"
+msgstr "Traiter le champ de recherche comme un code postal"
+
+msgid "This option works best when the API results are restricted to one or more regions."
+msgstr "Cette option fonctionne mieux lorsque les résultats API sont restreints à une ou plusieurs régions."
+
+msgid "Hide the map until the first search is made?"
+msgstr "Masquer la carte jusqu’à la première recherche ?"
+
+msgid "Please make sure to disable “Search around start location on page load” (Map) and “Attempt to auto-locate the user”, otherwise the map will still show on page load."
+msgstr "Désactivez « Rechercher autour du point de départ au chargement » (Carte) et « Tenter de localiser automatiquement l’utilisateur », sinon la carte s’affichera quand même."
+
+msgid "Hide the search results list?"
+msgstr "Masquer la liste des résultats ?"
+
+msgid "Only the search bar and the map are shown. The “No results found” message is shown in an overlay on the map."
+msgstr "Seuls la barre de recherche et la carte sont affichés. Le message « Aucun résultat » apparaît en surimpression sur la carte."
+
+msgid "Distance unit"
+msgstr "Unité de distance"
+
+msgid "km"
+msgstr "km"
+
+msgid "mi"
+msgstr "mi"
+
+msgid "Show search radius dropdown?"
+msgstr "Afficher le menu de rayon ?"
+
+msgid "Show max results dropdown?"
+msgstr "Afficher le menu de résultats max ?"
+
+msgid "Max search results"
+msgstr "Résultats de recherche max"
+
+msgid "Max results dropdown options (comma separated)"
+msgstr "Options du menu de résultats max (séparées par des virgules)"
+
+msgid "The default value is set as the selected max search results number."
+msgstr "La valeur par défaut est le nombre de résultats max sélectionné."
+
+msgid "Search radius options"
+msgstr "Options de rayon de recherche"
+
+msgid "Radius dropdown options (comma separated)"
+msgstr "Options du menu de rayon (séparées par des virgules)"
+
+msgid "The default value is set as the selected search radius number."
+msgstr "La valeur par défaut est le rayon de recherche sélectionné."
+
+msgid "Sort by"
+msgstr "Trier par"
+
+msgid "Distance"
+msgstr "Distance"
+
+msgid "Store name"
+msgstr "Nom du magasin"
+
+msgid "Sort order"
+msgstr "Ordre de tri"
+
+msgid "Ascending"
+msgstr "Croissant"
+
+msgid "Descending"
+msgstr "Décroissant"
+
+msgid "Enable category filter?"
+msgstr "Activer le filtre de catégorie ?"
+
+msgid "Filter type"
+msgstr "Type de filtre"
+
+msgid "Dropdown"
+msgstr "Liste déroulante"
+
+msgid "Checkboxes"
+msgstr "Cases à cocher"
+
+msgid "Only show locations that are in all the selected categories?"
+msgstr "N’afficher que les magasins présents dans toutes les catégories choisies ?"
+
+msgid "Only show the category filter?"
+msgstr "N’afficher que le filtre de catégorie ?"
+
+msgid "Enabling “only show the category filter” will automatically hide the location input field and the max results and radius filters."
+msgstr "Si seul le filtre de catégorie est affiché, le champ d’adresse et les filtres de rayon et de résultats sont masqués."
+
+msgid "Country and region filters"
+msgstr "Filtres de pays et de région"
+
+msgid "Show a country drop-down"
+msgstr "Afficher une liste déroulante de pays"
+
+msgid "Show a province / state drop-down (limited to the selected country)"
+msgstr "Afficher une liste déroulante de provinces / États (limitée au pays sélectionné)"
+
+msgid "Exclude locations from nearby countries?"
+msgstr "Exclure les magasins des pays voisins ?"
+
+msgid "Returns only locations in the same country as the search."
+msgstr "Ne renvoie que les magasins du même pays que la recherche."
+
+msgid "E.g. a search for a Canadian border town returns only Canadian locations, not ones a few km across the US border."
+msgstr "Ex. : une recherche pour une ville frontalière canadienne ne renvoie que des magasins canadiens, pas ceux à quelques km aux États-Unis."
+
+msgid "Return all locations when someone searches for a whole country or state?"
+msgstr "Retourner tous les magasins lors d’une recherche de pays ou de province ?"
+
+msgid "Ignore the max results and search radius limits for country or state searches."
+msgstr "Ignorer les limites de résultats et de rayon pour les recherches de pays ou de province."
+
+msgid "Show the number of returned results?"
+msgstr "Afficher le nombre de résultats ?"
+
+msgid "If no results are found, then show the nearest location ignoring the search radius?"
+msgstr "Si aucun résultat, afficher le magasin le plus proche en ignorant le rayon ?"
+
+msgid "If a search returns no locations within the chosen radius, the single closest location is shown instead."
+msgstr "Si aucune adresse n’est trouvée dans le rayon, le magasin le plus proche est affiché."
+
+msgid "Active"
+msgstr "Actif"
+
+msgid "Paused"
+msgstr "En pause"
+
+msgid "Inactive"
+msgstr "Inactif"
+
+msgid "Google Sheets link"
+msgstr "Lien Google Sheets"
+
+msgid "Share the sheet with “Anyone with the link can view”. The plugin reads https://docs.google.com/spreadsheets/d/{ID}/export?format=csv&gid={GID}. No Google login is required."
+msgstr "Partagez la feuille avec « Toute personne disposant du lien ». Le plugin lit https://docs.google.com/spreadsheets/d/{ID}/export?format=csv&gid={GID}. Aucune connexion Google n’est requise."
+
+msgid "Detect columns"
+msgstr "Détecter les colonnes"
+
+msgid "Optional Sheets API key"
+msgstr "Clé API Sheets facultative"
+
+msgid "Optional. Used for Google Sheets API v4 when the public CSV export is blocked. The sheet still needs to be accessible to the key."
+msgstr "Facultatif. Sert à l’API Google Sheets v4 si l’export CSV public est bloqué. La feuille doit rester accessible à la clé."
+
+msgid "Frequency"
+msgstr "Fréquence"
+
+msgid "Every 5 minutes"
+msgstr "Toutes les 5 minutes"
+
+msgid "Every 15 minutes"
+msgstr "Toutes les 15 minutes"
+
+msgid "Hourly"
+msgstr "Toutes les heures"
+
+msgid "Daily"
+msgstr "Quotidien"
+
+msgid "Uses WP-Cron custom schedules. If you set DISABLE_WP_CRON, trigger wp-cron.php from server cron (e.g. every 5 minutes) so these intervals can fire."
+msgstr "Utilise des horaires WP-Cron personnalisés. Si DISABLE_WP_CRON est défini, appelez wp-cron.php depuis le cron serveur (p. ex. toutes les 5 minutes)."
+
+msgid "Stores removed from the sheet"
+msgstr "Magasins retirés de la feuille"
+
+msgid "Leave them"
+msgstr "Les laisser"
+
+msgid "Set to draft"
+msgstr "Mettre en brouillon"
+
+msgid "Move to trash"
+msgstr "Mettre à la corbeille"
+
+msgid "Batch size"
+msgstr "Taille des lots"
+
+msgid "Column mapping"
+msgstr "Correspondance des colonnes"
+
+msgid "Paste a sheet URL and click Detect columns. Headers like name, address, city, province/state, postal code, country, phone, email, website, hours, category, lat, lng, description, and image are auto-detected."
+msgstr "Collez l’URL d’une feuille et cliquez sur Détecter les colonnes. Les en-têtes comme nom, adresse, ville, province/État, code postal, pays, téléphone, courriel, site, heures, catégorie, lat, lng, description et image sont détectés automatiquement."
+
+msgid "Store field"
+msgstr "Champ magasin"
+
+msgid "Sheet column index"
+msgstr "Index de colonne de la feuille"
+
+msgid "Dealer sheet compatibility"
+msgstr "Compatibilité avec les feuilles de détaillants"
+
+msgid "Treat the sheet as a dealer list (StorePoint-style export with brand columns)"
+msgstr "Traiter la feuille comme une liste de détaillants (export de type StorePoint avec colonnes de marques)"
+
+msgid "Comma-separated brands in the tags column and brand columns (one column per brand, marked with the brand name) become the category filter. Email, rep and customer number columns are never imported. Countries (CA, USA…) and websites are normalized, and identical duplicate rows are merged."
+msgstr "Les marques séparées par des virgules dans la colonne des étiquettes et les colonnes de marques (une colonne par marque, marquée du nom de la marque) deviennent le filtre de catégorie. Les colonnes de courriel, de représentant et de numéro de client ne sont jamais importées. Les pays (CA, USA…) et les sites web sont normalisés, et les lignes en double identiques sont fusionnées."
+
+msgid "Save mapping & settings"
+msgstr "Enregistrer le mapping et les réglages"
+
+msgid "Status"
+msgstr "Statut"
+
+msgid "Last checked:"
+msgstr "Dernière vérification :"
+
+msgid "Never"
+msgstr "Jamais"
+
+msgid "Last sync:"
+msgstr "Dernière synchro :"
+
+msgid "Next sync:"
+msgstr "Prochaine synchro :"
+
+msgid "Created:"
+msgstr "Créés :"
+
+msgid "Updated:"
+msgstr "Mis à jour :"
+
+msgid "Deleted:"
+msgstr "Supprimés :"
+
+msgid "Skipped:"
+msgstr "Ignorés :"
+
+msgid "Error log"
+msgstr "Journal des erreurs"
 
 msgid "Sync history"
 msgstr "Journal des synchros"
 
-msgid "Load the map"
-msgstr "Charger la carte"
+msgid "Each completed run is listed with the date, rows added, modified and deleted, and any errors. Entries older than %d days are purged automatically."
+msgstr "Chaque synchro terminée est listée avec la date, les lignes ajoutées, modifiées et supprimées, et les erreurs. Les entrées de plus de %d jours sont purgées automatiquement."
 
-msgid "Get directions"
-msgstr "Obtenir l’itinéraire"
+msgid "No syncs recorded yet."
+msgstr "Aucune synchro enregistrée pour le moment."
 
-msgid "No results found"
-msgstr "Aucun résultat"
-
-msgid "Please adjust your search"
-msgstr "Veuillez ajuster votre recherche"
+msgid "Date"
+msgstr "Date"
 
 msgid "Added"
 msgstr "Ajoutées"
@@ -238,5 +898,645 @@ msgstr "Supprimées"
 msgid "Errors"
 msgstr "Erreurs"
 
+msgid "Save & Start Sync"
+msgstr "Enregistrer et lancer la synchro"
+
+msgid "Sync Now"
+msgstr "Synchroniser maintenant"
+
+msgid "Resume"
+msgstr "Reprendre"
+
+msgid "Pause"
+msgstr "Pause"
+
+msgid "Remove Sync"
+msgstr "Supprimer la synchro"
+
+msgid "Enable store locator debug?"
+msgstr "Activer le débogage du localisateur ?"
+
+msgid "Admin bar menu"
+msgstr "Menu de la barre d’admin"
+
+msgid "Show a Stores shortcut in the admin bar"
+msgstr "Afficher un raccourci Magasins dans la barre d’admin"
+
+msgid "Enable compatibility mode?"
+msgstr "Activer le mode compatibilité ?"
+
+msgid "Avoid loading a second Google Maps script when another plugin already enqueued one."
+msgstr "Éviter de charger un second script Google Maps si un autre plugin l’a déjà mis en file."
+
+msgid "Search cache"
+msgstr "Cache de recherche"
+
+msgid "Cache search results"
+msgstr "Mettre en cache les résultats de recherche"
+
+msgid "Duration (seconds)"
+msgstr "Durée (secondes)"
+
+msgid "Caches"
+msgstr "Caches"
+
+msgid "Clear search cache"
+msgstr "Vider le cache de recherche"
+
+msgid "Clear geocode cache"
+msgstr "Vider le cache de géocodage"
+
+msgid "Geocode missing coordinates"
+msgstr "Géocoder les coordonnées manquantes"
+
+msgid "%1$d published stores, %2$d without coordinates."
+msgstr "%1$d magasins publiés, %2$d sans coordonnées."
+
+msgid "Geocode stores without coordinates"
+msgstr "Géocoder les magasins sans coordonnées"
+
+msgid "Settings transfer"
+msgstr "Transfert des réglages"
+
+msgid "Export settings"
+msgstr "Exporter les réglages"
+
+msgid "Import settings"
+msgstr "Importer les réglages"
+
+msgid "Open links in a new window?"
+msgstr "Ouvrir les liens dans une nouvelle fenêtre ?"
+
+msgid "Show a reset map button?"
+msgstr "Afficher un bouton de réinitialisation ?"
+
+msgid "Show the route on an external website?"
+msgstr "Afficher l’itinéraire sur un site externe ?"
+
+msgid "When enabled, clicking the directions link opens the route on an external website in a new window."
+msgstr "Si activé, le lien d’itinéraire ouvre le trajet sur un site externe dans une nouvelle fenêtre."
+
+msgid "Show a directions link"
+msgstr "Afficher un lien d’itinéraire"
+
+msgid "Draw the route on the embedded map (Google Maps only)"
+msgstr "Dessiner l’itinéraire sur la carte intégrée (Google Maps seulement)"
+
+msgid "Make the contact details always clickable?"
+msgstr "Rendre les coordonnées toujours cliquables ?"
+
+msgid "Hide days marked as closed in the opening hours?"
+msgstr "Masquer les jours fermés dans les heures d’ouverture ?"
+
+msgid "Show the current open / closed status?"
+msgstr "Afficher le statut ouvert / fermé ?"
+
+msgid "When this option is enabled, the results that are loaded automatically on page load are no longer cached."
+msgstr "Si cette option est activée, les résultats chargés automatiquement ne sont plus mis en cache."
+
+msgid "Make the current opening status expandable in the search results?"
+msgstr "Rendre le statut ouvert/fermé dépliable dans les résultats ?"
+
+msgid "Make the store name clickable if a store URL exists?"
+msgstr "Rendre le nom du magasin cliquable s’il a une URL ?"
+
+msgid "Make the phone number clickable on mobile devices?"
+msgstr "Rendre le numéro de téléphone cliquable sur mobile ?"
+
+msgid "Show a “Street view” link in the info window when available for the location?"
+msgstr "Afficher un lien « Street View » dans l’infobulle lorsqu’il est disponible ?"
+
+msgid "Show a “Zoom here” link in the info window?"
+msgstr "Afficher un lien « Zoomer ici » dans l’infobulle ?"
+
+msgid "Show the store thumbnail in the info window?"
+msgstr "Afficher la miniature du magasin dans l’infobulle ?"
+
+msgid "The thumbnail is the featured image of the store, and only shows for stores that have one."
+msgstr "La miniature est l’image mise en avant du magasin et n’apparaît que s’il en a une."
+
+msgid "On page load move the mouse cursor to the search field?"
+msgstr "Placer le curseur dans le champ de recherche au chargement ?"
+
+msgid "This option is disabled on mobile devices."
+msgstr "Cette option est désactivée sur les appareils mobiles."
+
+msgid "Hide the country in the results?"
+msgstr "Masquer le pays dans les résultats ?"
+
+msgid "Hide the distance in the results?"
+msgstr "Masquer la distance dans les résultats ?"
+
+msgid "When hovering over a search result, the matching marker"
+msgstr "Au survol d’un résultat, le marqueur correspondant"
+
+msgid "Bounces up and down"
+msgstr "Rebondit"
+
+msgid "Will open the info window"
+msgstr "Ouvre l’infobulle"
+
+msgid "Does not respond"
+msgstr "Ne réagit pas"
+
+msgid "Clicking on the address details opens the info window on the map?"
+msgstr "Un clic sur l’adresse ouvre l’infobulle sur la carte ?"
+
+msgid "Show categories?"
+msgstr "Afficher les catégories ?"
+
+msgid "List the categories of a store below its address in the search results."
+msgstr "Lister les catégories d’un magasin sous son adresse dans les résultats."
+
+msgid "Ask for map consent (GDPR)"
+msgstr "Demander le consentement pour la carte (RGPD)"
+
+msgid "Ask visitors for consent before the map loads"
+msgstr "Demander le consentement des visiteurs avant de charger la carte"
+
+msgid "No data found in CSV."
+msgstr "Aucune donnée trouvée dans le CSV."
+
+msgid "Row %1$d: %2$s"
+msgstr "Ligne %1$d : %2$s"
+
+msgid "Store name is required."
+msgstr "Le nom du magasin est obligatoire."
+
+msgid "Unknown status “%s” was reset to draft."
+msgstr "Le statut inconnu « %s » a été remis à brouillon."
+
+msgid "Please choose a CSV file."
+msgstr "Veuillez choisir un fichier CSV."
+
+msgid "The CSV file could not be uploaded."
+msgstr "Le fichier CSV n’a pas pu être téléversé."
+
+msgid "The uploaded file is not valid."
+msgstr "Le fichier téléversé n’est pas valide."
+
+msgid "The CSV file is too large."
+msgstr "Le fichier CSV est trop volumineux."
+
+msgid "Only CSV or TXT files are allowed."
+msgstr "Seuls les fichiers CSV ou TXT sont autorisés."
+
+msgid "Dealer"
+msgstr "Détaillant"
+
+msgid "Google Maps API key is not configured."
+msgstr "La clé API Google Maps n’est pas configurée."
+
+msgid "Geocoding failed."
+msgstr "Le géocodage a échoué."
+
+msgid "Reverse geocoding failed."
+msgstr "Le géocodage inversé a échoué."
+
+msgid "The geocoding service is busy. Please try again shortly."
+msgstr "Le service de géocodage est occupé. Réessayez sous peu."
+
+msgid "Too many geocoding requests. Please try again in a minute."
+msgstr "Trop de requêtes de géocodage. Réessayez dans une minute."
+
+msgid "A sync is already running. Try again in a few minutes."
+msgstr "Une synchro est déjà en cours. Réessayez dans quelques minutes."
+
+msgid "Row %1$d skipped (%2$s)."
+msgstr "Ligne %1$d ignorée (%2$s)."
+
+msgid "All up to date"
+msgstr "Tout est à jour"
+
+msgid "Sync in progress…"
+msgstr "Synchronisation en cours…"
+
+msgid "Sync completed."
+msgstr "Synchronisation terminée."
+
+msgid "The URL is not an allowed Google Sheets host."
+msgstr "L’URL n’appartient pas à un hôte Google Sheets autorisé."
+
+msgid "No Google Sheets URL configured."
+msgstr "Aucune URL Google Sheets configurée."
+
+msgid "Invalid Google Sheets URL."
+msgstr "URL Google Sheets invalide."
+
+msgid "Empty response from Google Sheets. Make sure the sheet is shared with “anyone with the link can view”."
+msgstr "Réponse vide de Google Sheets. Assurez-vous que la feuille est partagée avec « tous les utilisateurs disposant du lien »."
+
+msgid "Google Sheets returned a sign-in page instead of CSV. Share the sheet with “anyone with the link can view”."
+msgstr "Google Sheets a renvoyé une page de connexion au lieu du CSV. Partagez la feuille avec « tous les utilisateurs disposant du lien »."
+
+msgid "No data found in Google Sheets."
+msgstr "Aucune donnée trouvée dans Google Sheets."
+
+msgid "OpenStreetMap"
+msgstr "OpenStreetMap"
+
+msgid "CartoDB Positron"
+msgstr "CartoDB Positron"
+
+msgid "CartoDB Dark Matter"
+msgstr "CartoDB Dark Matter"
+
+msgid "OpenTopoMap"
+msgstr "OpenTopoMap"
+
+msgctxt "Post type general name"
+msgid "Stores"
+msgstr "Magasins"
+
+msgctxt "Post type singular name"
+msgid "Store"
+msgstr "Magasin"
+
+msgctxt "Admin Menu text"
+msgid "Stores"
+msgstr "Magasins"
+
+msgctxt "Add New on Toolbar"
+msgid "Store"
+msgstr "Magasin"
+
+msgid "Add New"
+msgstr "Ajouter"
+
+msgid "Add New Store"
+msgstr "Ajouter un magasin"
+
+msgid "New Store"
+msgstr "Nouveau magasin"
+
+msgid "Edit Store"
+msgstr "Modifier le magasin"
+
+msgid "View Store"
+msgstr "Voir le magasin"
+
+msgid "All Stores"
+msgstr "Tous les magasins"
+
+msgid "Search Stores"
+msgstr "Rechercher des magasins"
+
+msgid "Parent Stores:"
+msgstr "Magasins parents :"
+
+msgid "No stores found."
+msgstr "Aucun magasin trouvé."
+
+msgid "No stores found in Trash."
+msgstr "Aucun magasin trouvé dans la corbeille."
+
+msgctxt "Overrides the \"Featured Image\" phrase"
+msgid "Store Image"
+msgstr "Image du magasin"
+
+msgctxt "Overrides the \"Set featured image\" phrase"
+msgid "Set store image"
+msgstr "Définir l’image du magasin"
+
+msgctxt "Overrides the \"Remove featured image\" phrase"
+msgid "Remove store image"
+msgstr "Retirer l’image du magasin"
+
+msgctxt "Overrides the \"Use as featured image\" phrase"
+msgid "Use as store image"
+msgstr "Utiliser comme image du magasin"
+
+msgctxt "The post type archive label"
+msgid "Store archives"
+msgstr "Archives des magasins"
+
+msgctxt "Overrides the \"Insert into post\" phrase"
+msgid "Insert into store"
+msgstr "Insérer dans le magasin"
+
+msgctxt "Overrides the \"Uploaded to this post\" phrase"
+msgid "Uploaded to this store"
+msgstr "Téléversé dans ce magasin"
+
+msgctxt "Screen reader text"
+msgid "Filter stores list"
+msgstr "Filtrer la liste des magasins"
+
+msgctxt "Screen reader text"
+msgid "Stores list navigation"
+msgstr "Navigation de la liste des magasins"
+
+msgctxt "Screen reader text"
+msgid "Stores list"
+msgstr "Liste des magasins"
+
+msgid "Sorry, you are not allowed to geocode addresses."
+msgstr "Désolé, vous n’êtes pas autorisé à géocoder des adresses."
+
+msgctxt "taxonomy general name"
+msgid "Store Categories"
+msgstr "Catégories de magasin"
+
+msgctxt "taxonomy singular name"
+msgid "Store Category"
+msgstr "Catégorie de magasin"
+
+msgid "Search Store Categories"
+msgstr "Rechercher des catégories de magasin"
+
+msgid "Popular Store Categories"
+msgstr "Catégories de magasin populaires"
+
+msgid "All Store Categories"
+msgstr "Toutes les catégories de magasin"
+
+msgid "Parent Store Category"
+msgstr "Catégorie de magasin parente"
+
+msgid "Parent Store Category:"
+msgstr "Catégorie de magasin parente :"
+
+msgid "Edit Store Category"
+msgstr "Modifier la catégorie de magasin"
+
+msgid "Update Store Category"
+msgstr "Mettre à jour la catégorie de magasin"
+
+msgid "Add New Store Category"
+msgstr "Ajouter une catégorie de magasin"
+
+msgid "New Store Category Name"
+msgstr "Nom de la nouvelle catégorie de magasin"
+
+msgid "Separate store categories with commas"
+msgstr "Séparez les catégories de magasin par des virgules"
+
+msgid "Add or remove store categories"
+msgstr "Ajouter ou retirer des catégories de magasin"
+
+msgid "Choose from the most used store categories"
+msgstr "Choisir parmi les catégories de magasin les plus utilisées"
+
+msgid "No store categories found."
+msgstr "Aucune catégorie de magasin trouvée."
+
+msgid "Categories"
+msgstr "Catégories"
+
+msgctxt "taxonomy general name"
+msgid "Store Tags"
+msgstr "Étiquettes de magasin"
+
+msgctxt "taxonomy singular name"
+msgid "Store Tag"
+msgstr "Étiquette de magasin"
+
+msgid "Search Store Tags"
+msgstr "Rechercher des étiquettes de magasin"
+
+msgid "Popular Store Tags"
+msgstr "Étiquettes de magasin populaires"
+
+msgid "All Store Tags"
+msgstr "Toutes les étiquettes de magasin"
+
+msgid "Edit Store Tag"
+msgstr "Modifier l’étiquette de magasin"
+
+msgid "Update Store Tag"
+msgstr "Mettre à jour l’étiquette de magasin"
+
+msgid "Add New Store Tag"
+msgstr "Ajouter une étiquette de magasin"
+
+msgid "New Store Tag Name"
+msgstr "Nom de la nouvelle étiquette de magasin"
+
+msgid "Separate store tags with commas"
+msgstr "Séparez les étiquettes de magasin par des virgules"
+
+msgid "Add or remove store tags"
+msgstr "Ajouter ou retirer des étiquettes de magasin"
+
+msgid "Choose from the most used store tags"
+msgstr "Choisir parmi les étiquettes de magasin les plus utilisées"
+
+msgid "No store tags found."
+msgstr "Aucune étiquette de magasin trouvée."
+
+msgid "Tags"
+msgstr "Étiquettes"
+
+msgid "Marker Icon URL"
+msgstr "URL de l’icône de marqueur"
+
+msgid "Enter the URL of a custom marker icon for this category."
+msgstr "Entrez l’URL d’une icône de marqueur personnalisée pour cette catégorie."
+
 msgid "Color"
 msgstr "Couleur"
+
+msgid "Shown as a dot in the category filter and in the Color column."
+msgstr "Affichée sous forme de point dans le filtre de catégorie et dans la colonne Couleur."
+
+msgid "Monday"
+msgstr "Lundi"
+
+msgid "Tuesday"
+msgstr "Mardi"
+
+msgid "Wednesday"
+msgstr "Mercredi"
+
+msgid "Thursday"
+msgstr "Jeudi"
+
+msgid "Friday"
+msgstr "Vendredi"
+
+msgid "Saturday"
+msgstr "Samedi"
+
+msgid "Sunday"
+msgstr "Dimanche"
+
+msgid "Every 5 Minutes"
+msgstr "Toutes les 5 minutes"
+
+msgid "Every 15 Minutes"
+msgstr "Toutes les 15 minutes"
+
+msgid "Address or ZIP"
+msgstr "Adresse ou code postal"
+
+msgid "Your location"
+msgstr "Votre position"
+
+msgid "Search radius"
+msgstr "Rayon de recherche"
+
+msgid "Results"
+msgstr "Résultats"
+
+msgid "Category filter"
+msgstr "Filtre de catégorie"
+
+msgid "All categories"
+msgstr "Toutes les catégories"
+
+msgid "Use my location"
+msgstr "Utiliser ma position"
+
+msgid "Reset"
+msgstr "Réinitialiser"
+
+msgid "Get directions"
+msgstr "Obtenir l’itinéraire"
+
+msgid "No results found"
+msgstr "Aucun résultat"
+
+msgid "Please adjust your search"
+msgstr "Veuillez ajuster votre recherche"
+
+msgid "Hours"
+msgstr "Heures d’ouverture"
+
+msgid "Website"
+msgstr "Site web"
+
+msgid "More info"
+msgstr "Plus d’infos"
+
+msgid "More details"
+msgstr "Plus de détails"
+
+msgid "Street view"
+msgstr "Street View"
+
+msgid "Zoom here"
+msgstr "Zoomer ici"
+
+msgid "{number} results"
+msgstr "{number} résultats"
+
+msgid "{number} result"
+msgstr "{number} résultat"
+
+msgid "Load the map"
+msgstr "Charger la carte"
+
+msgid "This map loads tiles from an external map service. Accept to display the map."
+msgstr "Cette carte charge des tuiles d’un service externe. Acceptez pour l’afficher."
+
+msgid "Searching…"
+msgstr "Recherche…"
+
+msgid "Location permission was denied."
+msgstr "La permission de localisation a été refusée."
+
+msgid "Google Maps could not load. Check the API key. The map is using OpenStreetMap instead."
+msgstr "Google Maps n’a pas pu se charger. Vérifiez la clé API. La carte utilise OpenStreetMap à la place."
+
+msgid "Address field"
+msgstr "Champ adresse"
+
+msgid "Category first item"
+msgstr "Premier item de catégorie"
+
+msgid "Search button"
+msgstr "Bouton Rechercher"
+
+msgid "Searching (preloader text)"
+msgstr "Recherche (texte de préchargement)"
+
+msgid "URL"
+msgstr "URL"
+
+msgid "Directions"
+msgstr "Itinéraire"
+
+msgid "Number of results"
+msgstr "Nombre de résultats"
+
+msgid "Number of results (single)"
+msgstr "Nombre de résultats (singulier)"
+
+msgid "No default"
+msgstr "Aucun défaut"
+
+msgid "Canada"
+msgstr "Canada"
+
+msgid "United States"
+msgstr "États-Unis"
+
+msgid "France"
+msgstr "France"
+
+msgid "United Kingdom"
+msgstr "Royaume-Uni"
+
+msgid "Belgium"
+msgstr "Belgique"
+
+msgid "Switzerland"
+msgstr "Suisse"
+
+msgid "Germany"
+msgstr "Allemagne"
+
+msgid "Spain"
+msgstr "Espagne"
+
+msgid "Italy"
+msgstr "Italie"
+
+msgid "Australia"
+msgstr "Australie"
+
+msgid "Mexico"
+msgstr "Mexique"
+
+msgid "Fax:"
+msgstr "Télécopieur :"
+
+msgid "Locator settings"
+msgstr "Réglages du localisateur"
+
+msgid "Radius"
+msgstr "Rayon"
+
+msgid "Max results"
+msgstr "Nombre maximal de résultats"
+
+msgid "Category ID"
+msgstr "ID de catégorie"
+
+msgid "Map height"
+msgstr "Hauteur de la carte"
+
+msgid "Store Address"
+msgstr "Adresse du magasin"
+
+msgid "Store address"
+msgstr "Adresse du magasin"
+
+msgid "Store ID"
+msgstr "ID du magasin"
+
+msgid "Store Hours"
+msgstr "Heures d’ouverture du magasin"
+
+msgid "Store hours"
+msgstr "Heures d’ouverture du magasin"
+
+msgid "Store Map"
+msgstr "Carte du magasin"
+
+msgid "Store map"
+msgstr "Carte du magasin"
+
+msgid "Height"
+msgstr "Hauteur"
+

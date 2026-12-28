@@ -76,8 +76,8 @@ if ( $hide_list ) {
 if ( $hide_map ) {
 	$classes[] = 'oli-sl-hide-map';
 }
-if ( 'godin' === oli_sl_get_option( 'design_preset', '' ) ) {
-	$classes[] = 'oli-sl-preset-godin';
+if ( 'minimal' === oli_sl_design_preset() ) {
+	$classes[] = 'oli-sl-preset-minimal';
 }
 $show_country_filter = oli_sl_is_enabled( oli_sl_get_option( 'country_filter', '0' ) );
 $show_region_filter  = oli_sl_is_enabled( oli_sl_get_option( 'region_filter', '0' ) );
