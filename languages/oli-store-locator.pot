@@ -1,143 +1,2182 @@
 # Copyright (C) 2026 Olivier Bigras
-# This file is distributed under the GNU General Public License v2 or later.
+# This file is distributed under the GPL-2.0+.
 msgid ""
 msgstr ""
-"Project-Id-Version: Oli Store Locator 0.2.4\n"
-"Report-Msgid-Bugs-To: https://github.com/olivierbigras/Oli-Store-Locator\n"
-"POT-Creation-Date: 2026-10-20 00:00+0000\n"
+"Project-Id-Version: Oli Store Locator 0.3.3\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/oli-store-locator\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-28T00:46:09+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: oli-store-locator\n"
 
-msgid "Stores"
+#. Plugin Name of the plugin
+#: oli-store-locator.php
+#: assets/js/oli-sl-blocks.js:44
+msgid "Oli Store Locator"
 msgstr ""
 
-msgid "Store"
+#. Plugin URI of the plugin
+#: oli-store-locator.php
+msgid "https://github.com/olivierbigras/Oli-Store-Locator"
 msgstr ""
 
-msgid "Add New Store"
+#. Description of the plugin
+#: oli-store-locator.php
+msgid "A powerful and fully customizable store locator with Google Maps/Leaflet, Google Sheets sync, and extensive design options."
 msgstr ""
 
-msgid "Search"
+#. Author of the plugin
+#: oli-store-locator.php
+msgid "Olivier Bigras"
 msgstr ""
 
-msgid "Address or ZIP"
+#. Author URI of the plugin
+#: oli-store-locator.php
+msgid "https://olivierbigras.com/"
 msgstr ""
 
-msgid "Radius"
+#: admin/class-oli-sl-admin.php:83
+msgid "Looking up coordinates…"
 msgstr ""
 
-msgid "Use my location"
+#: admin/class-oli-sl-admin.php:84
+msgid "Syncing…"
 msgstr ""
 
-msgid "Directions"
+#: admin/class-oli-sl-admin.php:85
+msgid "Detecting columns…"
 msgstr ""
 
-msgid "No stores found."
-msgstr ""
-
-msgid "Google Sheets link"
-msgstr ""
-
-msgid "Sync Now"
-msgstr ""
-
-msgid "Save & Start Sync"
-msgstr ""
-
-msgid "Remove Sync"
-msgstr ""
-
-msgid "All up to date"
-msgstr ""
-
-msgid "Sorry, you are not allowed to geocode addresses."
-msgstr ""
-
-msgid "Too many geocoding requests. Please try again in a minute."
-msgstr ""
-
-msgid "The geocoding service is busy. Please try again shortly."
-msgstr ""
-
-msgid "The CSV file could not be uploaded."
-msgstr ""
-
-msgid "The uploaded file is not valid."
-msgstr ""
-
-msgid "The CSV file is too large."
-msgstr ""
-
-msgid "Only CSV or TXT files are allowed."
-msgstr ""
-
-msgid "The URL is not an allowed Google Sheets host."
-msgstr ""
-
-msgid "Limit Nominatim to 1 request per second (required by OpenStreetMap usage policy)"
-msgstr ""
-
-msgid "OpenStreetMap"
-msgstr ""
-
-msgid "API"
-msgstr ""
-
-msgid "User Experience"
-msgstr ""
-
-msgid "Markers"
-msgstr ""
-
-msgid "Store Editor"
-msgstr ""
-
-msgid "Local Pages"
-msgstr ""
-
-msgid "Tools"
-msgstr ""
-
-msgid "Design"
-msgstr ""
-
-msgid "Map service"
-msgstr ""
-
-msgid "Search method"
-msgstr ""
-
-msgid "Geocode API (default)"
-msgstr ""
-
-msgid "Name search (post / location name)"
-msgstr ""
-
-msgid "Show first in results?"
-msgstr ""
-
-msgid "Sync history"
-msgstr ""
-
-msgid "A sync is already running. Try again in a few minutes."
-msgstr ""
-
-msgid "Load the map"
-msgstr ""
-
-msgid "Get directions"
-msgstr ""
-
-msgid "No results found"
-msgstr ""
-
-msgid "Please adjust your search"
-msgstr ""
-
+#: admin/class-oli-sl-admin.php:86
+#: admin/class-oli-sl-admin.php:467
 msgid "Columns detected. The sheet CSV is valid."
 msgstr ""
 
+#. translators: 1: created count, 2: updated count, 3: skipped count
+#: admin/class-oli-sl-admin.php:131
+#, php-format
+msgid "Import finished. Created: %1$d, updated: %2$d, skipped: %3$d."
+msgstr ""
+
+#: admin/class-oli-sl-admin.php:166
+msgid "Google Sheets sync paused."
+msgstr ""
+
+#: admin/class-oli-sl-admin.php:174
+msgid "Google Sheets sync resumed."
+msgstr ""
+
+#: admin/class-oli-sl-admin.php:182
+msgid "Search cache cleared."
+msgstr ""
+
+#: admin/class-oli-sl-admin.php:188
+msgid "Geocode cache cleared."
+msgstr ""
+
+#. translators: %d: number of stores
+#: admin/class-oli-sl-admin.php:199
+#, php-format
+msgid "Geocoded %d stores."
+msgstr ""
+
+#: admin/class-oli-sl-admin.php:220
+msgid "Please choose a JSON settings file."
+msgstr ""
+
+#: admin/class-oli-sl-admin.php:226
+msgid "The settings file is not valid JSON."
+msgstr ""
+
+#: admin/class-oli-sl-admin.php:231
+msgid "Settings imported."
+msgstr ""
+
+#: admin/class-oli-sl-admin.php:243
+msgid "Google Sheets sync removed."
+msgstr ""
+
+#: admin/class-oli-sl-admin.php:292
+msgid "Sync Now finished."
+msgstr ""
+
+#: admin/class-oli-sl-admin.php:327
+msgid "Oli Store Locator: Google Maps is selected but no API key is set. The public map uses Leaflet until you add a key under Stores → Settings → API."
+msgstr ""
+
+#: admin/class-oli-sl-admin.php:360
+#: admin/class-oli-sl-metaboxes.php:54
+msgid "Address"
+msgstr ""
+
+#: admin/class-oli-sl-admin.php:361
+msgid "Coordinates"
+msgstr ""
+
+#: admin/class-oli-sl-admin.php:362
+msgid "Featured"
+msgstr ""
+
+#: admin/class-oli-sl-admin.php:388
+msgid "Yes"
+msgstr ""
+
+#: admin/class-oli-sl-admin.php:396
+msgid "Not geocoded"
+msgstr ""
+
+#: admin/class-oli-sl-admin.php:408
+#: admin/class-oli-sl-admin.php:437
+#: admin/class-oli-sl-admin.php:479
+msgid "Permission denied."
+msgstr ""
+
+#: admin/class-oli-sl-admin.php:413
+#: includes/class-oli-sl-geocoding.php:243
+msgid "Address is required."
+msgstr ""
+
+#: admin/class-oli-sl-admin.php:445
+#: admin/class-oli-sl-settings.php:155
+#: includes/class-oli-sl-google-sheets-sync.php:287
+msgid "The Google Sheet URL was not saved. Use a https://docs.google.com/spreadsheets/d/… link or a published CSV export URL."
+msgstr ""
+
+#: admin/class-oli-sl-admin.php:503
+msgid "Stores"
+msgstr ""
+
+#: admin/class-oli-sl-admin.php:512
+#: admin/class-oli-sl-settings.php:46
+msgid "Settings"
+msgstr ""
+
+#: admin/class-oli-sl-admin.php:591
+msgid "Sync failed."
+msgstr ""
+
+#. translators: 1: created, 2: updated, 3: deleted, 4: skipped
+#: admin/class-oli-sl-admin.php:597
+#, php-format
+msgid "Sync finished. Created: %1$d, updated: %2$d, deleted: %3$d, skipped: %4$d."
+msgstr ""
+
+#: admin/class-oli-sl-metaboxes.php:23
+msgid "Store Details"
+msgstr ""
+
+#: admin/class-oli-sl-metaboxes.php:58
+msgid "Address line 2"
+msgstr ""
+
+#: admin/class-oli-sl-metaboxes.php:62
+msgid "City"
+msgstr ""
+
+#: admin/class-oli-sl-metaboxes.php:66
+#: templates/store-locator.php:183
+msgid "Province / State"
+msgstr ""
+
+#: admin/class-oli-sl-metaboxes.php:70
+msgid "Postal / ZIP code"
+msgstr ""
+
+#: admin/class-oli-sl-metaboxes.php:74
+#: templates/store-locator.php:172
+msgid "Country"
+msgstr ""
+
+#: admin/class-oli-sl-metaboxes.php:78
+#: includes/oli-sl-functions.php:490
+#: includes/oli-sl-functions.php:646
+msgid "Phone"
+msgstr ""
+
+#: admin/class-oli-sl-metaboxes.php:82
+#: includes/oli-sl-functions.php:491
+#: includes/oli-sl-functions.php:647
+msgid "Fax"
+msgstr ""
+
+#: admin/class-oli-sl-metaboxes.php:86
+#: includes/oli-sl-functions.php:492
+#: includes/oli-sl-functions.php:648
+msgid "Email"
+msgstr ""
+
+#: admin/class-oli-sl-metaboxes.php:90
+msgid "Website URL"
+msgstr ""
+
+#: admin/class-oli-sl-metaboxes.php:94
+msgid "Image URL"
+msgstr ""
+
+#: admin/class-oli-sl-metaboxes.php:98
+msgid "Short description"
+msgstr ""
+
+#: admin/class-oli-sl-metaboxes.php:105
+msgid "Show first in results?"
+msgstr ""
+
+#: admin/class-oli-sl-metaboxes.php:129
+msgid "Opening hours"
+msgstr ""
+
+#: admin/class-oli-sl-metaboxes.php:131
+msgid "Day"
+msgstr ""
+
+#: admin/class-oli-sl-metaboxes.php:131
+#: includes/oli-sl-functions.php:502
+#: includes/oli-sl-functions.php:660
+msgid "Open"
+msgstr ""
+
+#: admin/class-oli-sl-metaboxes.php:131
+msgid "Close"
+msgstr ""
+
+#: admin/class-oli-sl-metaboxes.php:131
+#: includes/oli-sl-functions.php:503
+#: includes/oli-sl-functions.php:661
+msgid "Closed"
+msgstr ""
+
+#: admin/class-oli-sl-metaboxes.php:142
+msgid "A text version is also stored for templates and CSV export."
+msgstr ""
+
+#: admin/class-oli-sl-metaboxes.php:153
+#: admin/views/tab-map.php:26
+msgid "Latitude"
+msgstr ""
+
+#: admin/class-oli-sl-metaboxes.php:155
+#: admin/views/tab-map.php:27
+msgid "Longitude"
+msgstr ""
+
+#: admin/class-oli-sl-metaboxes.php:157
+msgid "Manual lat/lng override (do not auto-geocode this store)"
+msgstr ""
+
+#: admin/class-oli-sl-metaboxes.php:158
+msgid "Lookup coordinates from address"
+msgstr ""
+
+#. translators: %s: weekday name
+#: admin/class-oli-sl-metaboxes.php:249
+#: includes/class-oli-sl-hours.php:127
+#, php-format
+msgid "%s: Closed"
+msgstr ""
+
+#. translators: 1: weekday, 2: open time, 3: close time
+#: admin/class-oli-sl-metaboxes.php:252
+#: includes/class-oli-sl-hours.php:131
+#, php-format
+msgid "%1$s: %2$s – %3$s"
+msgstr ""
+
+#: admin/class-oli-sl-metaboxes.php:291
+#: includes/class-oli-sl-csv-handler.php:320
+msgid "Invalid coordinates were cleared; the store is not geolocated."
+msgstr ""
+
+#: admin/class-oli-sl-settings.php:24
+msgid "API"
+msgstr ""
+
+#: admin/class-oli-sl-settings.php:25
+#: admin/views/tab-design.php:96
+#: includes/oli-sl-functions.php:477
+#: templates/store-locator.php:193
+msgid "Search"
+msgstr ""
+
+#: admin/class-oli-sl-settings.php:26
+msgid "Map"
+msgstr ""
+
+#: admin/class-oli-sl-settings.php:27
+msgid "User Experience"
+msgstr ""
+
+#: admin/class-oli-sl-settings.php:28
+msgid "Markers"
+msgstr ""
+
+#: admin/class-oli-sl-settings.php:29
+msgid "Store Editor"
+msgstr ""
+
+#: admin/class-oli-sl-settings.php:30
+msgid "Local Pages"
+msgstr ""
+
+#: admin/class-oli-sl-settings.php:31
+msgid "Labels"
+msgstr ""
+
+#: admin/class-oli-sl-settings.php:32
+msgid "Tools"
+msgstr ""
+
+#: admin/class-oli-sl-settings.php:33
+msgid "Design"
+msgstr ""
+
+#: admin/class-oli-sl-settings.php:34
+msgid "Import / Export"
+msgstr ""
+
+#: admin/class-oli-sl-settings.php:35
+msgid "Google Sheets"
+msgstr ""
+
+#: admin/class-oli-sl-settings.php:45
+msgid "Store Locator Settings"
+msgstr ""
+
+#: admin/class-oli-sl-settings.php:233
+msgid "Custom map style JSON is invalid and was kept as entered. Fix it to apply custom styles."
+msgstr ""
+
+#: admin/views/tab-api.php:14
+msgid "Map service"
+msgstr ""
+
+#: admin/views/tab-api.php:17
+msgid "OpenStreetMap (free, no API key)"
+msgstr ""
+
+#: admin/views/tab-api.php:18
+msgid "Google Maps"
+msgstr ""
+
+#: admin/views/tab-api.php:20
+msgid "OpenStreetMap uses Leaflet tiles. Google Maps needs a browser key for the JavaScript API."
+msgstr ""
+
+#: admin/views/tab-api.php:24
+msgid "Server geocoder"
+msgstr ""
+
+#: admin/views/tab-api.php:27
+msgid "Nominatim (OpenStreetMap, rate limited)"
+msgstr ""
+
+#: admin/views/tab-api.php:28
+msgid "Google Geocoding API"
+msgstr ""
+
+#: admin/views/tab-api.php:30
+msgid "A request to the selected geocoding service is made when a new location is created and no coordinates are provided."
+msgstr ""
+
+#: admin/views/tab-api.php:34
+msgid "Browser key"
+msgstr ""
+
+#: admin/views/tab-api.php:37
+msgid "A browser key allows you to monitor the usage of the Google Maps JavaScript API. Required for Google Maps."
+msgstr ""
+
+#: admin/views/tab-api.php:41
+msgid "Server key"
+msgstr ""
+
+#: admin/views/tab-api.php:44
+msgid "A server key allows you to monitor the usage of the Google Maps Geocoding API. Required for Google Maps geocoding. Falls back to the browser key if empty."
+msgstr ""
+
+#: admin/views/tab-api.php:48
+msgid "API response language"
+msgstr ""
+
+#: admin/views/tab-api.php:51
+msgid "By default the API will attempt to load the most appropriate language based on the users location or browser settings."
+msgstr ""
+
+#: admin/views/tab-api.php:55
+msgid "Country filtering"
+msgstr ""
+
+#: admin/views/tab-api.php:58
+msgid "Bias results (soft)"
+msgstr ""
+
+#: admin/views/tab-api.php:59
+msgid "Restrict results (hard)"
+msgstr ""
+
+#: admin/views/tab-api.php:61
+msgid "Bias (soft) favors a single country but still returns matches everywhere. Restrict (hard) limits the results to the selected countries."
+msgstr ""
+
+#: admin/views/tab-api.php:65
+msgid "Bias country"
+msgstr ""
+
+#: admin/views/tab-api.php:72
+msgid "Prefers results from the selected country when a search is ambiguous, but never excludes results elsewhere."
+msgstr ""
+
+#: admin/views/tab-api.php:76
+msgid "Restrict countries"
+msgstr ""
+
+#: admin/views/tab-api.php:79
+msgid "Comma-separated country names used when country filtering is set to restrict."
+msgstr ""
+
+#: admin/views/tab-api.php:83
+msgid "Nominatim rate limit"
+msgstr ""
+
+#: admin/views/tab-api.php:85
+msgid "Limit Nominatim to 1 request per second (required by OpenStreetMap usage policy)"
+msgstr ""
+
+#: admin/views/tab-design.php:14
+msgid "List layout"
+msgstr ""
+
+#: admin/views/tab-design.php:17
+msgid "Below map"
+msgstr ""
+
+#: admin/views/tab-design.php:18
+msgid "Beside map (list left)"
+msgstr ""
+
+#: admin/views/tab-design.php:19
+msgid "Beside map (list right)"
+msgstr ""
+
+#: admin/views/tab-design.php:24
+msgid "Design preset"
+msgstr ""
+
+#: admin/views/tab-design.php:27
+#: admin/views/tab-map.php:13
+msgid "Default"
+msgstr ""
+
+#: admin/views/tab-design.php:28
+msgid "Minimal (black & white, dealer directory)"
+msgstr ""
+
+#: admin/views/tab-design.php:33
+msgid "Mobile layout"
+msgstr ""
+
+#: admin/views/tab-design.php:36
+msgid "Map then list"
+msgstr ""
+
+#: admin/views/tab-design.php:37
+msgid "List then map"
+msgstr ""
+
+#: admin/views/tab-design.php:42
+msgid "Map size"
+msgstr ""
+
+#: admin/views/tab-design.php:44
+msgid "Height (px)"
+msgstr ""
+
+#: admin/views/tab-design.php:47
+msgid "Width"
+msgstr ""
+
+#: admin/views/tab-design.php:53
+msgid "Colors"
+msgstr ""
+
+#: admin/views/tab-design.php:55
+msgid "Primary"
+msgstr ""
+
+#: admin/views/tab-design.php:56
+msgid "Buttons"
+msgstr ""
+
+#: admin/views/tab-design.php:57
+msgid "Button text"
+msgstr ""
+
+#: admin/views/tab-design.php:58
+#: admin/views/tab-design.php:67
+msgid "Text"
+msgstr ""
+
+#: admin/views/tab-design.php:59
+msgid "List hover"
+msgstr ""
+
+#: admin/views/tab-design.php:60
+msgid "Fonts inherit from the active theme."
+msgstr ""
+
+#: admin/views/tab-design.php:64
+msgid "Info window style"
+msgstr ""
+
+#: admin/views/tab-design.php:66
+msgid "Background"
+msgstr ""
+
+#: admin/views/tab-design.php:68
+msgid "Corner radius (px)"
+msgstr ""
+
+#: admin/views/tab-design.php:69
+msgid "Drop shadow"
+msgstr ""
+
+#: admin/views/tab-design.php:73
+msgid "List template"
+msgstr ""
+
+#: admin/views/tab-design.php:76
+msgid "Optional HTML with {{title}}, {{address}}, {{city}}, {{phone}}, {{hours}}, {{distance}}, {{url}}, {{permalink}}, {{status}} placeholders. Leave blank for the default list."
+msgstr ""
+
+#: admin/views/tab-design.php:80
+msgid "Info window template"
+msgstr ""
+
+#: admin/views/tab-design.php:86
+msgid "Custom CSS"
+msgstr ""
+
+#: admin/views/tab-design.php:92
+msgid "Live preview"
+msgstr ""
+
+#: admin/views/tab-design.php:95
+msgid "Map preview"
+msgstr ""
+
+#: admin/views/tab-design.php:98
+msgid "Sample store result"
+msgstr ""
+
+#: admin/views/tab-design.php:99
+msgid "Another store"
+msgstr ""
+
+#: admin/views/tab-editor.php:14
+msgid "Default country"
+msgstr ""
+
+#: admin/views/tab-editor.php:24
+msgid "Map type for the location preview"
+msgstr ""
+
+#: admin/views/tab-editor.php:34
+#: admin/views/tab-editor.php:35
+msgid "Hide the opening hours?"
+msgstr ""
+
+#: admin/views/tab-editor.php:38
+msgid "Opening hours input type"
+msgstr ""
+
+#: admin/views/tab-editor.php:41
+msgid "Textarea"
+msgstr ""
+
+#: admin/views/tab-editor.php:42
+msgid "Dropdowns (recommended)"
+msgstr ""
+
+#: admin/views/tab-editor.php:47
+msgid "The default opening hours"
+msgstr ""
+
+#: admin/views/tab-editor.php:50
+msgid "The default country and opening hours are only used when a new store is created. So changing the default values will have no effect on existing store locations."
+msgstr ""
+
+#: admin/views/tab-editor.php:54
+msgid "Hidden editor fields"
+msgstr ""
+
+#: admin/views/tab-editor.php:56
+msgid "Hide the phone field"
+msgstr ""
+
+#: admin/views/tab-editor.php:57
+msgid "Hide the fax field"
+msgstr ""
+
+#: admin/views/tab-editor.php:58
+msgid "Hide the email field"
+msgstr ""
+
+#: admin/views/tab-editor.php:59
+msgid "Hide the website field"
+msgstr ""
+
+#: admin/views/tab-import.php:12
+msgid "Export stores"
+msgstr ""
+
+#: admin/views/tab-import.php:16
+msgid "Download CSV"
+msgstr ""
+
+#: admin/views/tab-import.php:19
+msgid "Import stores"
+msgstr ""
+
+#: admin/views/tab-import.php:26
+msgid "Columns are auto-detected (Name, Address, City, Province/State, Postal code, Country, Phone, Email, Website, Hours, Category, Lat, Lng, Description, Image, ID). Existing stores are matched by ID when present."
+msgstr ""
+
+#: admin/views/tab-import.php:27
+msgid "Import CSV"
+msgstr ""
+
+#: admin/views/tab-labels.php:14
+msgid "Override frontend strings. Leave blank to use the translated defaults. If WPML, or a plugin using the WPML API is active, the labels below are the source text."
+msgstr ""
+
+#: admin/views/tab-local.php:14
+msgid "Create landing pages?"
+msgstr ""
+
+#: admin/views/tab-local.php:16
+msgid "Enable public single store pages"
+msgstr ""
+
+#: admin/views/tab-local.php:17
+msgid "Enabling this option will create single pages for all store locations. Copy templates/single-store.php to yourtheme/oli-store-locator/ to customize the landing page."
+msgstr ""
+
+#: admin/views/tab-local.php:21
+#: admin/views/tab-local.php:23
+msgid "Remove the front base from the permalink structure?"
+msgstr ""
+
+#: admin/views/tab-local.php:24
+msgid "If a front base is set (for example /blog/), enabling this option will remove it from the store locator permalinks."
+msgstr ""
+
+#: admin/views/tab-local.php:28
+msgid "Store slug"
+msgstr ""
+
+#: admin/views/tab-local.php:34
+msgid "Category in permalinks"
+msgstr ""
+
+#: admin/views/tab-local.php:35
+msgid "Include the store category in the permalink when possible."
+msgstr ""
+
+#: admin/views/tab-map.php:14
+msgid "Silver"
+msgstr ""
+
+#: admin/views/tab-map.php:15
+msgid "Retro"
+msgstr ""
+
+#: admin/views/tab-map.php:16
+msgid "Dark"
+msgstr ""
+
+#: admin/views/tab-map.php:17
+msgid "Night"
+msgstr ""
+
+#: admin/views/tab-map.php:18
+msgid "Aubergine"
+msgstr ""
+
+#: admin/views/tab-map.php:19
+msgid "Custom JSON"
+msgstr ""
+
+#: admin/views/tab-map.php:24
+#: includes/oli-sl-functions.php:497
+#: includes/oli-sl-functions.php:653
+msgid "Start location"
+msgstr ""
+
+#: admin/views/tab-map.php:28
+msgid "Where the map opens before a search. Featured stores still appear above other results."
+msgstr ""
+
+#: admin/views/tab-map.php:32
+msgid "Initial zoom level"
+msgstr ""
+
+#: admin/views/tab-map.php:38
+msgid "Max auto zoom level"
+msgstr ""
+
+#: admin/views/tab-map.php:44
+msgid "Map type"
+msgstr ""
+
+#: admin/views/tab-map.php:54
+msgid "Load locations on page load"
+msgstr ""
+
+#: admin/views/tab-map.php:56
+msgid "Search around start location on page load"
+msgstr ""
+
+#: admin/views/tab-map.php:60
+msgid "Controls"
+msgstr ""
+
+#: admin/views/tab-map.php:62
+msgid "Scroll wheel zoom"
+msgstr ""
+
+#: admin/views/tab-map.php:63
+msgid "Map controls (zoom, pan)"
+msgstr ""
+
+#: admin/views/tab-map.php:64
+msgid "Street View control (Google)"
+msgstr ""
+
+#: admin/views/tab-map.php:65
+msgid "Fit map to results"
+msgstr ""
+
+#: admin/views/tab-map.php:66
+msgid "Draw search radius circle"
+msgstr ""
+
+#: admin/views/tab-map.php:70
+msgid "Google map style"
+msgstr ""
+
+#: admin/views/tab-map.php:81
+msgid "Leaflet tiles"
+msgstr ""
+
+#: admin/views/tab-map.php:87
+msgid "Custom URL template"
+msgstr ""
+
+#: admin/views/tab-map.php:92
+msgid "The stored tile key for OpenStreetMap remains “osm”."
+msgstr ""
+
+#: admin/views/tab-markers.php:12
+msgid "Pick a default marker, or upload your own image. Category markers override the default when a store belongs to that category."
+msgstr ""
+
+#: admin/views/tab-markers.php:15
+msgid "Default marker icon"
+msgstr ""
+
+#: admin/views/tab-markers.php:18
+msgid "Upload"
+msgstr ""
+
+#: admin/views/tab-markers.php:22
+#: admin/views/tab-markers.php:23
+msgid "Hide the start marker?"
+msgstr ""
+
+#: admin/views/tab-markers.php:26
+#: admin/views/tab-markers.php:28
+msgid "Show start marker on top of store markers?"
+msgstr ""
+
+#: admin/views/tab-markers.php:29
+msgid "When enabled, the start marker will always appear above store markers on the map, even when they overlap."
+msgstr ""
+
+#: admin/views/tab-markers.php:33
+#: admin/views/tab-markers.php:35
+msgid "Enable marker clusters?"
+msgstr ""
+
+#: admin/views/tab-markers.php:36
+msgid "Recommended for maps with a large amount of markers."
+msgstr ""
+
+#: admin/views/tab-markers.php:37
+msgid "Exclude the start marker from the marker cluster?"
+msgstr ""
+
+#: admin/views/tab-markers.php:41
+msgid "Max zoom level"
+msgstr ""
+
+#: admin/views/tab-markers.php:44
+msgid "If this zoom level is reached or exceeded, all markers are moved out of the marker cluster and shown as individual markers."
+msgstr ""
+
+#: admin/views/tab-markers.php:48
+msgid "Cluster size"
+msgstr ""
+
+#: admin/views/tab-markers.php:51
+msgid "This pixel value determines how close markers need to be to each other to be grouped into a cluster. A larger number will result in a lower amount of clusters."
+msgstr ""
+
+#: admin/views/tab-markers.php:55
+msgid "Cluster colors"
+msgstr ""
+
+#: admin/views/tab-markers.php:57
+msgid "Low density color"
+msgstr ""
+
+#: admin/views/tab-markers.php:58
+msgid "Label color"
+msgstr ""
+
+#: admin/views/tab-markers.php:62
+msgid "Featured store color"
+msgstr ""
+
+#: admin/views/tab-markers.php:65
+msgid "Used for stores marked “Show first in results?” in the store editor."
+msgstr ""
+
+#: admin/views/tab-search.php:14
+msgid "Search method"
+msgstr ""
+
+#: admin/views/tab-search.php:17
+msgid "Geocode API (default)"
+msgstr ""
+
+#: admin/views/tab-search.php:18
+msgid "Name search (post / location name)"
+msgstr ""
+
+#: admin/views/tab-search.php:23
+msgid "Placeholder for the search field"
+msgstr ""
+
+#: admin/views/tab-search.php:29
+msgid "Attempt to auto-locate the user"
+msgstr ""
+
+#: admin/views/tab-search.php:31
+msgid "Offer “Use my location” (HTML5 geolocation)"
+msgstr ""
+
+#: admin/views/tab-search.php:32
+msgid "A HTTPS connection is required before the Geolocation API can access the user’s location. This option is ignored for a store locator that sets its own start point in the shortcode or block."
+msgstr ""
+
+#: admin/views/tab-search.php:36
+msgid "Enable autocomplete?"
+msgstr ""
+
+#: admin/views/tab-search.php:38
+msgid "Address / ZIP autocomplete"
+msgstr ""
+
+#: admin/views/tab-search.php:39
+msgid "Automatically start a search when an autocomplete value is selected?"
+msgstr ""
+
+#: admin/views/tab-search.php:43
+msgid "Force zip code only search"
+msgstr ""
+
+#: admin/views/tab-search.php:45
+msgid "Treat the search field as a postal / ZIP code"
+msgstr ""
+
+#: admin/views/tab-search.php:46
+msgid "This option works best when the API results are restricted to one or more regions."
+msgstr ""
+
+#: admin/views/tab-search.php:50
+#: admin/views/tab-search.php:52
+msgid "Hide the map until the first search is made?"
+msgstr ""
+
+#: admin/views/tab-search.php:53
+msgid "Please make sure to disable “Search around start location on page load” (Map) and “Attempt to auto-locate the user”, otherwise the map will still show on page load."
+msgstr ""
+
+#: admin/views/tab-search.php:57
+#: admin/views/tab-search.php:59
+msgid "Hide the search results list?"
+msgstr ""
+
+#: admin/views/tab-search.php:60
+msgid "Only the search bar and the map are shown. The “No results found” message is shown in an overlay on the map."
+msgstr ""
+
+#: admin/views/tab-search.php:64
+msgid "Distance unit"
+msgstr ""
+
+#: admin/views/tab-search.php:66
+#: includes/oli-sl-functions.php:506
+msgid "km"
+msgstr ""
+
+#: admin/views/tab-search.php:67
+#: includes/oli-sl-functions.php:507
+msgid "mi"
+msgstr ""
+
+#: admin/views/tab-search.php:71
+#: admin/views/tab-search.php:72
+msgid "Show search radius dropdown?"
+msgstr ""
+
+#: admin/views/tab-search.php:75
+#: admin/views/tab-search.php:76
+msgid "Show max results dropdown?"
+msgstr ""
+
+#: admin/views/tab-search.php:79
+msgid "Max search results"
+msgstr ""
+
+#: admin/views/tab-search.php:83
+msgid "Max results dropdown options (comma separated)"
+msgstr ""
+
+#: admin/views/tab-search.php:87
+msgid "The default value is set as the selected max search results number."
+msgstr ""
+
+#: admin/views/tab-search.php:91
+msgid "Search radius options"
+msgstr ""
+
+#: admin/views/tab-search.php:95
+msgid "Radius dropdown options (comma separated)"
+msgstr ""
+
+#: admin/views/tab-search.php:99
+msgid "The default value is set as the selected search radius number."
+msgstr ""
+
+#: admin/views/tab-search.php:103
+msgid "Sort by"
+msgstr ""
+
+#: admin/views/tab-search.php:106
+msgid "Distance"
+msgstr ""
+
+#: admin/views/tab-search.php:107
+#: includes/oli-sl-functions.php:480
+#: includes/oli-sl-functions.php:633
+#: templates/store-locator.php:29
+msgid "Store name"
+msgstr ""
+
+#: admin/views/tab-search.php:112
+msgid "Sort order"
+msgstr ""
+
+#: admin/views/tab-search.php:115
+msgid "Ascending"
+msgstr ""
+
+#: admin/views/tab-search.php:116
+msgid "Descending"
+msgstr ""
+
+#: admin/views/tab-search.php:121
+#: admin/views/tab-search.php:123
+msgid "Enable category filter?"
+msgstr ""
+
+#: admin/views/tab-search.php:125
+msgid "Filter type"
+msgstr ""
+
+#: admin/views/tab-search.php:127
+msgid "Dropdown"
+msgstr ""
+
+#: admin/views/tab-search.php:128
+msgid "Checkboxes"
+msgstr ""
+
+#: admin/views/tab-search.php:131
+msgid "Only show locations that are in all the selected categories?"
+msgstr ""
+
+#: admin/views/tab-search.php:132
+msgid "Only show the category filter?"
+msgstr ""
+
+#: admin/views/tab-search.php:133
+msgid "Enabling “only show the category filter” will automatically hide the location input field and the max results and radius filters."
+msgstr ""
+
+#: admin/views/tab-search.php:137
+msgid "Country and region filters"
+msgstr ""
+
+#: admin/views/tab-search.php:139
+msgid "Show a country drop-down"
+msgstr ""
+
+#: admin/views/tab-search.php:140
+msgid "Show a province / state drop-down (limited to the selected country)"
+msgstr ""
+
+#: admin/views/tab-search.php:144
+msgid "Exclude locations from nearby countries?"
+msgstr ""
+
+#: admin/views/tab-search.php:146
+msgid "Returns only locations in the same country as the search."
+msgstr ""
+
+#: admin/views/tab-search.php:147
+msgid "E.g. a search for a Canadian border town returns only Canadian locations, not ones a few km across the US border."
+msgstr ""
+
+#: admin/views/tab-search.php:151
+msgid "Return all locations when someone searches for a whole country or state?"
+msgstr ""
+
+#: admin/views/tab-search.php:153
+msgid "Ignore the max results and search radius limits for country or state searches."
+msgstr ""
+
+#: admin/views/tab-search.php:157
+#: admin/views/tab-search.php:158
+msgid "Show the number of returned results?"
+msgstr ""
+
+#: admin/views/tab-search.php:161
+msgid "If no results are found, then show the nearest location ignoring the search radius?"
+msgstr ""
+
+#: admin/views/tab-search.php:163
+msgid "If a search returns no locations within the chosen radius, the single closest location is shown instead."
+msgstr ""
+
+#: admin/views/tab-sync.php:21
+msgid "Active"
+msgstr ""
+
+#: admin/views/tab-sync.php:21
+msgid "Paused"
+msgstr ""
+
+#: admin/views/tab-sync.php:21
+msgid "Inactive"
+msgstr ""
+
+#: admin/views/tab-sync.php:28
+msgid "Google Sheets link"
+msgstr ""
+
+#: admin/views/tab-sync.php:31
+msgid "Share the sheet with “Anyone with the link can view”. The plugin reads https://docs.google.com/spreadsheets/d/{ID}/export?format=csv&gid={GID}. No Google login is required."
+msgstr ""
+
+#: admin/views/tab-sync.php:32
+msgid "Detect columns"
+msgstr ""
+
+#: admin/views/tab-sync.php:36
+msgid "Optional Sheets API key"
+msgstr ""
+
+#: admin/views/tab-sync.php:39
+msgid "Optional. Used for Google Sheets API v4 when the public CSV export is blocked. The sheet still needs to be accessible to the key."
+msgstr ""
+
+#: admin/views/tab-sync.php:43
+msgid "Frequency"
+msgstr ""
+
+#: admin/views/tab-sync.php:46
+msgid "Every 5 minutes"
+msgstr ""
+
+#: admin/views/tab-sync.php:47
+msgid "Every 15 minutes"
+msgstr ""
+
+#: admin/views/tab-sync.php:48
+msgid "Hourly"
+msgstr ""
+
+#: admin/views/tab-sync.php:49
+msgid "Daily"
+msgstr ""
+
+#: admin/views/tab-sync.php:51
+msgid "Uses WP-Cron custom schedules. If you set DISABLE_WP_CRON, trigger wp-cron.php from server cron (e.g. every 5 minutes) so these intervals can fire."
+msgstr ""
+
+#: admin/views/tab-sync.php:55
+msgid "Stores removed from the sheet"
+msgstr ""
+
+#: admin/views/tab-sync.php:58
+msgid "Leave them"
+msgstr ""
+
+#: admin/views/tab-sync.php:59
+msgid "Set to draft"
+msgstr ""
+
+#: admin/views/tab-sync.php:60
+msgid "Move to trash"
+msgstr ""
+
+#: admin/views/tab-sync.php:65
+msgid "Batch size"
+msgstr ""
+
+#: admin/views/tab-sync.php:71
+msgid "Column mapping"
+msgstr ""
+
+#: admin/views/tab-sync.php:75
+msgid "Paste a sheet URL and click Detect columns. Headers like name, address, city, province/state, postal code, country, phone, email, website, hours, category, lat, lng, description, and image are auto-detected."
+msgstr ""
+
+#: admin/views/tab-sync.php:78
+msgid "Store field"
+msgstr ""
+
+#: admin/views/tab-sync.php:78
+msgid "Sheet column index"
+msgstr ""
+
+#: admin/views/tab-sync.php:95
+msgid "Dealer sheet compatibility"
+msgstr ""
+
+#: admin/views/tab-sync.php:97
+msgid "Treat the sheet as a dealer list (StorePoint-style export with brand columns)"
+msgstr ""
+
+#: admin/views/tab-sync.php:98
+msgid "Comma-separated brands in the tags column and brand columns (one column per brand, marked with the brand name) become the category filter. Email, rep and customer number columns are never imported. Countries (CA, USA…) and websites are normalized, and identical duplicate rows are merged."
+msgstr ""
+
+#: admin/views/tab-sync.php:102
+msgid "Save mapping & settings"
+msgstr ""
+
+#: admin/views/tab-sync.php:106
+msgid "Status"
+msgstr ""
+
+#: admin/views/tab-sync.php:113
+msgid "Last checked:"
+msgstr ""
+
+#: admin/views/tab-sync.php:113
+#: admin/views/tab-sync.php:114
+msgid "Never"
+msgstr ""
+
+#: admin/views/tab-sync.php:114
+msgid "Last sync:"
+msgstr ""
+
+#: admin/views/tab-sync.php:115
+msgid "Next sync:"
+msgstr ""
+
+#: admin/views/tab-sync.php:117
+msgid "Created:"
+msgstr ""
+
+#: admin/views/tab-sync.php:118
+msgid "Updated:"
+msgstr ""
+
+#: admin/views/tab-sync.php:119
+msgid "Deleted:"
+msgstr ""
+
+#: admin/views/tab-sync.php:120
+msgid "Skipped:"
+msgstr ""
+
+#: admin/views/tab-sync.php:124
+msgid "Error log"
+msgstr ""
+
+#: admin/views/tab-sync.php:138
+msgid "Sync history"
+msgstr ""
+
+#. translators: %d: retention days
+#: admin/views/tab-sync.php:144
+#, php-format
+msgid "Each completed run is listed with the date, rows added, modified and deleted, and any errors. Entries older than %d days are purged automatically."
+msgstr ""
+
+#: admin/views/tab-sync.php:151
+msgid "No syncs recorded yet."
+msgstr ""
+
+#: admin/views/tab-sync.php:156
+msgid "Date"
+msgstr ""
+
+#: admin/views/tab-sync.php:157
+msgid "Added"
+msgstr ""
+
+#: admin/views/tab-sync.php:158
+msgid "Modified"
+msgstr ""
+
+#: admin/views/tab-sync.php:159
+msgid "Deleted"
+msgstr ""
+
+#: admin/views/tab-sync.php:160
+msgid "Errors"
+msgstr ""
+
+#: admin/views/tab-sync.php:189
+msgid "Save & Start Sync"
+msgstr ""
+
+#: admin/views/tab-sync.php:194
+msgid "Sync Now"
+msgstr ""
+
+#: admin/views/tab-sync.php:200
+msgid "Resume"
+msgstr ""
+
+#: admin/views/tab-sync.php:206
+msgid "Pause"
+msgstr ""
+
+#: admin/views/tab-sync.php:212
+msgid "Remove Sync"
+msgstr ""
+
+#: admin/views/tab-tools.php:41
+#: admin/views/tab-tools.php:42
+msgid "Enable store locator debug?"
+msgstr ""
+
+#: admin/views/tab-tools.php:45
+msgid "Admin bar menu"
+msgstr ""
+
+#: admin/views/tab-tools.php:46
+msgid "Show a Stores shortcut in the admin bar"
+msgstr ""
+
+#: admin/views/tab-tools.php:49
+msgid "Enable compatibility mode?"
+msgstr ""
+
+#: admin/views/tab-tools.php:50
+msgid "Avoid loading a second Google Maps script when another plugin already enqueued one."
+msgstr ""
+
+#: admin/views/tab-tools.php:53
+msgid "Search cache"
+msgstr ""
+
+#: admin/views/tab-tools.php:55
+msgid "Cache search results"
+msgstr ""
+
+#: admin/views/tab-tools.php:57
+msgid "Duration (seconds)"
+msgstr ""
+
+#: admin/views/tab-tools.php:67
+msgid "Caches"
+msgstr ""
+
+#: admin/views/tab-tools.php:71
+msgid "Clear search cache"
+msgstr ""
+
+#: admin/views/tab-tools.php:76
+msgid "Clear geocode cache"
+msgstr ""
+
+#: admin/views/tab-tools.php:79
+msgid "Geocode missing coordinates"
+msgstr ""
+
+#. translators: 1: published stores, 2: missing coords
+#: admin/views/tab-tools.php:80
+#, php-format
+msgid "%1$d published stores, %2$d without coordinates."
+msgstr ""
+
+#: admin/views/tab-tools.php:84
+msgid "Geocode stores without coordinates"
+msgstr ""
+
+#: admin/views/tab-tools.php:87
+msgid "Settings transfer"
+msgstr ""
+
+#: admin/views/tab-tools.php:91
+msgid "Export settings"
+msgstr ""
+
+#: admin/views/tab-tools.php:97
+msgid "Import settings"
+msgstr ""
+
+#: admin/views/tab-ux.php:14
+#: admin/views/tab-ux.php:15
+msgid "Open links in a new window?"
+msgstr ""
+
+#: admin/views/tab-ux.php:18
+#: admin/views/tab-ux.php:19
+msgid "Show a reset map button?"
+msgstr ""
+
+#: admin/views/tab-ux.php:22
+msgid "Show the route on an external website?"
+msgstr ""
+
+#: admin/views/tab-ux.php:24
+msgid "When enabled, clicking the directions link opens the route on an external website in a new window."
+msgstr ""
+
+#: admin/views/tab-ux.php:25
+msgid "Show a directions link"
+msgstr ""
+
+#: admin/views/tab-ux.php:26
+msgid "Draw the route on the embedded map (Google Maps only)"
+msgstr ""
+
+#: admin/views/tab-ux.php:30
+#: admin/views/tab-ux.php:31
+msgid "Make the contact details always clickable?"
+msgstr ""
+
+#: admin/views/tab-ux.php:34
+#: admin/views/tab-ux.php:35
+msgid "Hide days marked as closed in the opening hours?"
+msgstr ""
+
+#: admin/views/tab-ux.php:38
+#: admin/views/tab-ux.php:40
+msgid "Show the current open / closed status?"
+msgstr ""
+
+#: admin/views/tab-ux.php:41
+msgid "When this option is enabled, the results that are loaded automatically on page load are no longer cached."
+msgstr ""
+
+#: admin/views/tab-ux.php:42
+msgid "Make the current opening status expandable in the search results?"
+msgstr ""
+
+#: admin/views/tab-ux.php:46
+#: admin/views/tab-ux.php:47
+msgid "Make the store name clickable if a store URL exists?"
+msgstr ""
+
+#: admin/views/tab-ux.php:50
+#: admin/views/tab-ux.php:51
+msgid "Make the phone number clickable on mobile devices?"
+msgstr ""
+
+#: admin/views/tab-ux.php:54
+#: admin/views/tab-ux.php:55
+msgid "Show a “Street view” link in the info window when available for the location?"
+msgstr ""
+
+#: admin/views/tab-ux.php:58
+#: admin/views/tab-ux.php:59
+msgid "Show a “Zoom here” link in the info window?"
+msgstr ""
+
+#: admin/views/tab-ux.php:62
+#: admin/views/tab-ux.php:64
+msgid "Show the store thumbnail in the info window?"
+msgstr ""
+
+#: admin/views/tab-ux.php:65
+msgid "The thumbnail is the featured image of the store, and only shows for stores that have one."
+msgstr ""
+
+#: admin/views/tab-ux.php:69
+#: admin/views/tab-ux.php:71
+msgid "On page load move the mouse cursor to the search field?"
+msgstr ""
+
+#: admin/views/tab-ux.php:72
+msgid "This option is disabled on mobile devices."
+msgstr ""
+
+#: admin/views/tab-ux.php:76
+#: admin/views/tab-ux.php:77
+msgid "Hide the country in the results?"
+msgstr ""
+
+#: admin/views/tab-ux.php:80
+#: admin/views/tab-ux.php:81
+msgid "Hide the distance in the results?"
+msgstr ""
+
+#: admin/views/tab-ux.php:84
+msgid "When hovering over a search result, the matching marker"
+msgstr ""
+
+#: admin/views/tab-ux.php:87
+msgid "Bounces up and down"
+msgstr ""
+
+#: admin/views/tab-ux.php:88
+msgid "Will open the info window"
+msgstr ""
+
+#: admin/views/tab-ux.php:89
+msgid "Does not respond"
+msgstr ""
+
+#: admin/views/tab-ux.php:94
+#: admin/views/tab-ux.php:95
+msgid "Clicking on the address details opens the info window on the map?"
+msgstr ""
+
+#: admin/views/tab-ux.php:98
+msgid "Show categories?"
+msgstr ""
+
+#: admin/views/tab-ux.php:99
+msgid "List the categories of a store below its address in the search results."
+msgstr ""
+
+#: admin/views/tab-ux.php:102
+msgid "Ask for map consent (GDPR)"
+msgstr ""
+
+#: admin/views/tab-ux.php:104
+msgid "Ask visitors for consent before the map loads"
+msgstr ""
+
+#: includes/class-oli-sl-csv-handler.php:104
+msgid "No data found in CSV."
+msgstr ""
+
+#. translators: 1: row number, 2: error message
+#. translators: 1: row number, 2: warning
+#: includes/class-oli-sl-csv-handler.php:125
+#: includes/class-oli-sl-csv-handler.php:138
+#, php-format
+msgid "Row %1$d: %2$s"
+msgstr ""
+
+#: includes/class-oli-sl-csv-handler.php:164
+msgid "Store name is required."
+msgstr ""
+
+#. translators: %s: rejected status value
+#: includes/class-oli-sl-csv-handler.php:253
+#, php-format
+msgid "Unknown status “%s” was reset to draft."
+msgstr ""
+
+#: includes/class-oli-sl-csv-parser.php:389
+msgid "Please choose a CSV file."
+msgstr ""
+
+#: includes/class-oli-sl-csv-parser.php:393
+msgid "The CSV file could not be uploaded."
+msgstr ""
+
+#: includes/class-oli-sl-csv-parser.php:398
+#: includes/class-oli-sl-csv-parser.php:402
+msgid "The uploaded file is not valid."
+msgstr ""
+
+#: includes/class-oli-sl-csv-parser.php:410
+msgid "The CSV file is too large."
+msgstr ""
+
+#: includes/class-oli-sl-csv-parser.php:425
+msgid "Only CSV or TXT files are allowed."
+msgstr ""
+
+#: includes/class-oli-sl-dealer-sheet.php:282
+msgid "Dealer"
+msgstr ""
+
+#: includes/class-oli-sl-geocoding-google.php:54
+#: includes/class-oli-sl-geocoding-google.php:101
+#: includes/class-oli-sl-geocoding-google.php:143
+msgid "Google Maps API key is not configured."
+msgstr ""
+
+#: includes/class-oli-sl-geocoding-google.php:80
+#: includes/class-oli-sl-geocoding-nominatim.php:62
+msgid "Geocoding failed."
+msgstr ""
+
+#: includes/class-oli-sl-geocoding-google.php:127
+#: includes/class-oli-sl-geocoding-nominatim.php:110
+msgid "Reverse geocoding failed."
+msgstr ""
+
+#: includes/class-oli-sl-geocoding-nominatim.php:192
+msgid "The geocoding service is busy. Please try again shortly."
+msgstr ""
+
+#: includes/class-oli-sl-geocoding.php:211
+msgid "Too many geocoding requests. Please try again in a minute."
+msgstr ""
+
+#: includes/class-oli-sl-google-sheets-sync.php:56
+#: includes/class-oli-sl-google-sheets-sync.php:61
+msgid "A sync is already running. Try again in a few minutes."
+msgstr ""
+
+#. translators: 1: row number, 2: skip reason
+#: includes/class-oli-sl-google-sheets-sync.php:108
+#, php-format
+msgid "Row %1$d skipped (%2$s)."
+msgstr ""
+
+#: includes/class-oli-sl-google-sheets-sync.php:116
+#: includes/class-oli-sl-google-sheets-sync.php:163
+#: includes/class-oli-sl-google-sheets-sync.php:224
+msgid "All up to date"
+msgstr ""
+
+#: includes/class-oli-sl-google-sheets-sync.php:140
+#: includes/class-oli-sl-google-sheets-sync.php:240
+msgid "Sync in progress…"
+msgstr ""
+
+#: includes/class-oli-sl-google-sheets-sync.php:164
+#: includes/class-oli-sl-google-sheets-sync.php:225
+msgid "Sync completed."
+msgstr ""
+
+#: includes/class-oli-sl-google-sheets-sync.php:265
+#: includes/class-oli-sl-google-sheets-sync.php:347
+msgid "The URL is not an allowed Google Sheets host."
+msgstr ""
+
+#: includes/class-oli-sl-google-sheets-sync.php:283
+msgid "No Google Sheets URL configured."
+msgstr ""
+
+#: includes/class-oli-sl-google-sheets-sync.php:303
+#: includes/class-oli-sl-google-sheets-sync.php:352
+msgid "Invalid Google Sheets URL."
+msgstr ""
+
+#: includes/class-oli-sl-google-sheets-sync.php:322
+msgid "Empty response from Google Sheets. Make sure the sheet is shared with “anyone with the link can view”."
+msgstr ""
+
+#: includes/class-oli-sl-google-sheets-sync.php:326
+#: includes/class-oli-sl-google-sheets-sync.php:372
+#: includes/class-oli-sl-google-sheets-sync.php:409
+msgid "Google Sheets returned a sign-in page instead of CSV. Share the sheet with “anyone with the link can view”."
+msgstr ""
+
+#: includes/class-oli-sl-google-sheets-sync.php:332
+#: includes/class-oli-sl-google-sheets-sync.php:414
+msgid "No data found in Google Sheets."
+msgstr ""
+
+#: includes/class-oli-sl-map-styles.php:116
+msgid "OpenStreetMap"
+msgstr ""
+
+#: includes/class-oli-sl-map-styles.php:121
+msgid "CartoDB Positron"
+msgstr ""
+
+#: includes/class-oli-sl-map-styles.php:126
+msgid "CartoDB Dark Matter"
+msgstr ""
+
+#: includes/class-oli-sl-map-styles.php:131
+msgid "OpenTopoMap"
+msgstr ""
+
+#: includes/class-oli-sl-post-type.php:25
+msgctxt "Post type general name"
+msgid "Stores"
+msgstr ""
+
+#: includes/class-oli-sl-post-type.php:26
+msgctxt "Post type singular name"
+msgid "Store"
+msgstr ""
+
+#: includes/class-oli-sl-post-type.php:27
+msgctxt "Admin Menu text"
+msgid "Stores"
+msgstr ""
+
+#: includes/class-oli-sl-post-type.php:28
+msgctxt "Add New on Toolbar"
+msgid "Store"
+msgstr ""
+
+#: includes/class-oli-sl-post-type.php:29
+msgid "Add New"
+msgstr ""
+
+#: includes/class-oli-sl-post-type.php:30
+msgid "Add New Store"
+msgstr ""
+
+#: includes/class-oli-sl-post-type.php:31
+msgid "New Store"
+msgstr ""
+
+#: includes/class-oli-sl-post-type.php:32
+msgid "Edit Store"
+msgstr ""
+
+#: includes/class-oli-sl-post-type.php:33
+msgid "View Store"
+msgstr ""
+
+#: includes/class-oli-sl-post-type.php:34
+msgid "All Stores"
+msgstr ""
+
+#: includes/class-oli-sl-post-type.php:35
+msgid "Search Stores"
+msgstr ""
+
+#: includes/class-oli-sl-post-type.php:36
+msgid "Parent Stores:"
+msgstr ""
+
+#: includes/class-oli-sl-post-type.php:37
+msgid "No stores found."
+msgstr ""
+
+#: includes/class-oli-sl-post-type.php:38
+msgid "No stores found in Trash."
+msgstr ""
+
+#: includes/class-oli-sl-post-type.php:39
+msgctxt "Overrides the \"Featured Image\" phrase"
+msgid "Store Image"
+msgstr ""
+
+#: includes/class-oli-sl-post-type.php:40
+msgctxt "Overrides the \"Set featured image\" phrase"
+msgid "Set store image"
+msgstr ""
+
+#: includes/class-oli-sl-post-type.php:41
+msgctxt "Overrides the \"Remove featured image\" phrase"
+msgid "Remove store image"
+msgstr ""
+
+#: includes/class-oli-sl-post-type.php:42
+msgctxt "Overrides the \"Use as featured image\" phrase"
+msgid "Use as store image"
+msgstr ""
+
+#: includes/class-oli-sl-post-type.php:43
+msgctxt "The post type archive label"
+msgid "Store archives"
+msgstr ""
+
+#: includes/class-oli-sl-post-type.php:44
+msgctxt "Overrides the \"Insert into post\" phrase"
+msgid "Insert into store"
+msgstr ""
+
+#: includes/class-oli-sl-post-type.php:45
+msgctxt "Overrides the \"Uploaded to this post\" phrase"
+msgid "Uploaded to this store"
+msgstr ""
+
+#: includes/class-oli-sl-post-type.php:46
+msgctxt "Screen reader text"
+msgid "Filter stores list"
+msgstr ""
+
+#: includes/class-oli-sl-post-type.php:47
+msgctxt "Screen reader text"
+msgid "Stores list navigation"
+msgstr ""
+
+#: includes/class-oli-sl-post-type.php:48
+msgctxt "Screen reader text"
+msgid "Stores list"
+msgstr ""
+
+#: includes/class-oli-sl-rest-api.php:98
+msgid "Sorry, you are not allowed to geocode addresses."
+msgstr ""
+
+#: includes/class-oli-sl-taxonomies.php:22
+msgctxt "taxonomy general name"
+msgid "Store Categories"
+msgstr ""
+
+#: includes/class-oli-sl-taxonomies.php:23
+msgctxt "taxonomy singular name"
+msgid "Store Category"
+msgstr ""
+
+#: includes/class-oli-sl-taxonomies.php:24
+msgid "Search Store Categories"
+msgstr ""
+
+#: includes/class-oli-sl-taxonomies.php:25
+msgid "Popular Store Categories"
+msgstr ""
+
+#: includes/class-oli-sl-taxonomies.php:26
+msgid "All Store Categories"
+msgstr ""
+
+#: includes/class-oli-sl-taxonomies.php:27
+msgid "Parent Store Category"
+msgstr ""
+
+#: includes/class-oli-sl-taxonomies.php:28
+msgid "Parent Store Category:"
+msgstr ""
+
+#: includes/class-oli-sl-taxonomies.php:29
+msgid "Edit Store Category"
+msgstr ""
+
+#: includes/class-oli-sl-taxonomies.php:30
+msgid "Update Store Category"
+msgstr ""
+
+#: includes/class-oli-sl-taxonomies.php:31
+msgid "Add New Store Category"
+msgstr ""
+
+#: includes/class-oli-sl-taxonomies.php:32
+msgid "New Store Category Name"
+msgstr ""
+
+#: includes/class-oli-sl-taxonomies.php:33
+msgid "Separate store categories with commas"
+msgstr ""
+
+#: includes/class-oli-sl-taxonomies.php:34
+msgid "Add or remove store categories"
+msgstr ""
+
+#: includes/class-oli-sl-taxonomies.php:35
+msgid "Choose from the most used store categories"
+msgstr ""
+
+#: includes/class-oli-sl-taxonomies.php:36
+msgid "No store categories found."
+msgstr ""
+
+#: includes/class-oli-sl-taxonomies.php:37
+msgid "Categories"
+msgstr ""
+
+#: includes/class-oli-sl-taxonomies.php:55
+msgctxt "taxonomy general name"
+msgid "Store Tags"
+msgstr ""
+
+#: includes/class-oli-sl-taxonomies.php:56
+msgctxt "taxonomy singular name"
+msgid "Store Tag"
+msgstr ""
+
+#: includes/class-oli-sl-taxonomies.php:57
+msgid "Search Store Tags"
+msgstr ""
+
+#: includes/class-oli-sl-taxonomies.php:58
+msgid "Popular Store Tags"
+msgstr ""
+
+#: includes/class-oli-sl-taxonomies.php:59
+msgid "All Store Tags"
+msgstr ""
+
+#: includes/class-oli-sl-taxonomies.php:62
+msgid "Edit Store Tag"
+msgstr ""
+
+#: includes/class-oli-sl-taxonomies.php:63
+msgid "Update Store Tag"
+msgstr ""
+
+#: includes/class-oli-sl-taxonomies.php:64
+msgid "Add New Store Tag"
+msgstr ""
+
+#: includes/class-oli-sl-taxonomies.php:65
+msgid "New Store Tag Name"
+msgstr ""
+
+#: includes/class-oli-sl-taxonomies.php:66
+msgid "Separate store tags with commas"
+msgstr ""
+
+#: includes/class-oli-sl-taxonomies.php:67
+msgid "Add or remove store tags"
+msgstr ""
+
+#: includes/class-oli-sl-taxonomies.php:68
+msgid "Choose from the most used store tags"
+msgstr ""
+
+#: includes/class-oli-sl-taxonomies.php:69
+msgid "No store tags found."
+msgstr ""
+
+#: includes/class-oli-sl-taxonomies.php:70
+msgid "Tags"
+msgstr ""
+
+#: includes/class-oli-sl-taxonomies.php:95
+#: includes/class-oli-sl-taxonomies.php:119
+msgid "Marker Icon URL"
+msgstr ""
+
+#: includes/class-oli-sl-taxonomies.php:97
+#: includes/class-oli-sl-taxonomies.php:123
+msgid "Enter the URL of a custom marker icon for this category."
+msgstr ""
+
+#: includes/class-oli-sl-taxonomies.php:100
+#: includes/class-oli-sl-taxonomies.php:128
+#: includes/class-oli-sl-taxonomies.php:176
+msgid "Color"
+msgstr ""
+
+#: includes/class-oli-sl-taxonomies.php:102
+#: includes/class-oli-sl-taxonomies.php:132
+msgid "Shown as a dot in the category filter and in the Color column."
+msgstr ""
+
+#: includes/oli-sl-functions.php:277
+msgid "Monday"
+msgstr ""
+
+#: includes/oli-sl-functions.php:278
+msgid "Tuesday"
+msgstr ""
+
+#: includes/oli-sl-functions.php:279
+msgid "Wednesday"
+msgstr ""
+
+#: includes/oli-sl-functions.php:280
+msgid "Thursday"
+msgstr ""
+
+#: includes/oli-sl-functions.php:281
+msgid "Friday"
+msgstr ""
+
+#: includes/oli-sl-functions.php:282
+msgid "Saturday"
+msgstr ""
+
+#: includes/oli-sl-functions.php:283
+msgid "Sunday"
+msgstr ""
+
+#: includes/oli-sl-functions.php:376
+msgid "Every 5 Minutes"
+msgstr ""
+
+#: includes/oli-sl-functions.php:380
+msgid "Every 15 Minutes"
+msgstr ""
+
+#: includes/oli-sl-functions.php:478
+#: templates/store-locator.php:30
+msgid "Address or ZIP"
+msgstr ""
+
+#: includes/oli-sl-functions.php:479
+#: includes/oli-sl-functions.php:632
+msgid "Your location"
+msgstr ""
+
+#: includes/oli-sl-functions.php:481
+#: includes/oli-sl-functions.php:635
+#: templates/store-locator.php:125
+msgid "Search radius"
+msgstr ""
+
+#: includes/oli-sl-functions.php:482
+#: includes/oli-sl-functions.php:636
+#: templates/store-locator.php:135
+msgid "Results"
+msgstr ""
+
+#: includes/oli-sl-functions.php:483
+#: includes/oli-sl-functions.php:637
+#: templates/store-locator.php:146
+#: templates/store-locator.php:160
+msgid "Category filter"
+msgstr ""
+
+#: includes/oli-sl-functions.php:484
+#: templates/store-locator.php:162
+msgid "All categories"
+msgstr ""
+
+#: includes/oli-sl-functions.php:485
+#: includes/oli-sl-functions.php:640
+#: templates/store-locator.php:195
+msgid "Use my location"
+msgstr ""
+
+#: includes/oli-sl-functions.php:486
+#: includes/oli-sl-functions.php:641
+#: templates/store-locator.php:198
+msgid "Reset"
+msgstr ""
+
+#: includes/oli-sl-functions.php:487
+#: includes/oli-sl-functions.php:655
+msgid "Get directions"
+msgstr ""
+
+#: includes/oli-sl-functions.php:488
+#: includes/oli-sl-functions.php:642
+msgid "No results found"
+msgstr ""
+
+#: includes/oli-sl-functions.php:489
+#: includes/oli-sl-functions.php:643
+msgid "Please adjust your search"
+msgstr ""
+
+#: includes/oli-sl-functions.php:493
+#: includes/oli-sl-functions.php:652
+msgid "Hours"
+msgstr ""
+
+#: includes/oli-sl-functions.php:494
+#: includes/oli-sl-functions.php:649
+#: templates/single-store.php:46
+msgid "Website"
+msgstr ""
+
+#: includes/oli-sl-functions.php:495
+#: includes/oli-sl-functions.php:645
+msgid "More info"
+msgstr ""
+
+#: includes/oli-sl-functions.php:496
+#: includes/oli-sl-functions.php:651
+msgid "More details"
+msgstr ""
+
+#: includes/oli-sl-functions.php:498
+#: includes/oli-sl-functions.php:656
+msgid "Street view"
+msgstr ""
+
+#: includes/oli-sl-functions.php:499
+#: includes/oli-sl-functions.php:657
+msgid "Zoom here"
+msgstr ""
+
+#: includes/oli-sl-functions.php:500
+msgid "{number} results"
+msgstr ""
+
+#: includes/oli-sl-functions.php:501
+msgid "{number} result"
+msgstr ""
+
+#: includes/oli-sl-functions.php:504
+#: includes/oli-sl-functions.php:662
+#: templates/store-locator.php:111
+msgid "Load the map"
+msgstr ""
+
+#: includes/oli-sl-functions.php:505
+#: templates/store-locator.php:110
+msgid "This map loads tiles from an external map service. Accept to display the map."
+msgstr ""
+
+#: includes/oli-sl-functions.php:508
+msgid "Searching…"
+msgstr ""
+
+#: includes/oli-sl-functions.php:509
+msgid "Location permission was denied."
+msgstr ""
+
+#: includes/oli-sl-functions.php:510
 msgid "Google Maps could not load. Check the API key. The map is using OpenStreetMap instead."
+msgstr ""
+
+#: includes/oli-sl-functions.php:634
+msgid "Address field"
+msgstr ""
+
+#: includes/oli-sl-functions.php:638
+msgid "Category first item"
+msgstr ""
+
+#: includes/oli-sl-functions.php:639
+msgid "Search button"
+msgstr ""
+
+#: includes/oli-sl-functions.php:644
+msgid "Searching (preloader text)"
+msgstr ""
+
+#: includes/oli-sl-functions.php:650
+msgid "URL"
+msgstr ""
+
+#: includes/oli-sl-functions.php:654
+msgid "Directions"
+msgstr ""
+
+#: includes/oli-sl-functions.php:658
+msgid "Number of results"
+msgstr ""
+
+#: includes/oli-sl-functions.php:659
+msgid "Number of results (single)"
+msgstr ""
+
+#: includes/oli-sl-functions.php:673
+msgid "No default"
+msgstr ""
+
+#: includes/oli-sl-functions.php:674
+msgid "Canada"
+msgstr ""
+
+#: includes/oli-sl-functions.php:675
+msgid "United States"
+msgstr ""
+
+#: includes/oli-sl-functions.php:676
+msgid "France"
+msgstr ""
+
+#: includes/oli-sl-functions.php:677
+msgid "United Kingdom"
+msgstr ""
+
+#: includes/oli-sl-functions.php:678
+msgid "Belgium"
+msgstr ""
+
+#: includes/oli-sl-functions.php:679
+msgid "Switzerland"
+msgstr ""
+
+#: includes/oli-sl-functions.php:680
+msgid "Germany"
+msgstr ""
+
+#: includes/oli-sl-functions.php:681
+msgid "Spain"
+msgstr ""
+
+#: includes/oli-sl-functions.php:682
+msgid "Italy"
+msgstr ""
+
+#: includes/oli-sl-functions.php:683
+msgid "Australia"
+msgstr ""
+
+#: includes/oli-sl-functions.php:684
+msgid "Mexico"
+msgstr ""
+
+#: templates/single-store.php:40
+msgid "Fax:"
+msgstr ""
+
+#: assets/js/oli-sl-blocks.js:53
+msgid "Locator settings"
+msgstr ""
+
+#: assets/js/oli-sl-blocks.js:54
+msgid "Radius"
+msgstr ""
+
+#: assets/js/oli-sl-blocks.js:55
+msgid "Max results"
+msgstr ""
+
+#: assets/js/oli-sl-blocks.js:56
+msgid "Category ID"
+msgstr ""
+
+#: assets/js/oli-sl-blocks.js:57
+msgid "Map height"
+msgstr ""
+
+#: assets/js/oli-sl-blocks.js:66
+msgid "Store Address"
+msgstr ""
+
+#: assets/js/oli-sl-blocks.js:70
+msgid "Store address"
+msgstr ""
+
+#: assets/js/oli-sl-blocks.js:70
+#: assets/js/oli-sl-blocks.js:82
+#: assets/js/oli-sl-blocks.js:98
+msgid "Store ID"
+msgstr ""
+
+#: assets/js/oli-sl-blocks.js:78
+msgid "Store Hours"
+msgstr ""
+
+#: assets/js/oli-sl-blocks.js:82
+msgid "Store hours"
+msgstr ""
+
+#: assets/js/oli-sl-blocks.js:90
+msgid "Store Map"
+msgstr ""
+
+#: assets/js/oli-sl-blocks.js:97
+msgid "Store map"
+msgstr ""
+
+#: assets/js/oli-sl-blocks.js:99
+msgid "Height"
 msgstr ""

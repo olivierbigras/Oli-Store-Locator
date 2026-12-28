@@ -1,11 +1,11 @@
 <?php
 /**
- * Dealer sheet compatibility (Godin "Master Dealers" / StorePoint exports).
+ * Dealer sheet compatibility (dealer list / StorePoint exports with brand columns).
  *
  * Enabled with the dealer_sheet_compat option. Normalizes mapped rows from a
  * dealer spreadsheet before they are imported or synced:
  * - comma-separated brand lists in tags become store categories (pipe separated);
- * - brand columns (Godin, Seagull, Norman, A&L, S&P…) are merged into categories;
+ * - brand columns (one column per brand) are merged into categories;
  * - private columns (email, rep, customer number) are never imported;
  * - country aliases (CA → Canada, USA → United States) are normalized;
  * - website values without a scheme get https://, placeholders (N/A, "NO - …") are dropped;
@@ -361,8 +361,8 @@ class Oli_SL_Dealer_Sheet {
 	 * @return array
 	 */
 	public static function body_class( $classes ) {
-		if ( 'godin' === oli_sl_get_option( 'design_preset', '' ) && is_array( $classes ) && self::page_has_locator() ) {
-			$classes[] = 'oli-sl-godin-preset';
+		if ( 'minimal' === oli_sl_design_preset() && is_array( $classes ) && self::page_has_locator() ) {
+			$classes[] = 'oli-sl-minimal-preset';
 		}
 		return $classes;
 	}
@@ -384,13 +384,13 @@ class Oli_SL_Dealer_Sheet {
 	}
 
 	/**
-	 * Display label for a country value (French names on French pages, Godin preset only).
+	 * Display label for a country value (French names on French pages, minimal preset only).
 	 *
 	 * @param string $country Country value stored on stores.
 	 * @return string
 	 */
 	public static function country_label( $country ) {
-		if ( 'godin' !== oli_sl_get_option( 'design_preset', '' ) || is_admin() || ! self::is_french() ) {
+		if ( 'minimal' !== oli_sl_design_preset() || is_admin() || ! self::is_french() ) {
 			return $country;
 		}
 		$fr = array(
@@ -439,7 +439,7 @@ class Oli_SL_Dealer_Sheet {
 	}
 
 	/**
-	 * French labels for the Godin preset when TranslatePress serves /fr/.
+	 * French labels for the minimal preset when TranslatePress serves /fr/.
 	 *
 	 * TranslatePress translates rendered text, but not placeholders, and its
 	 * dictionary may not contain the plugin strings yet. Only labels left at
@@ -450,7 +450,7 @@ class Oli_SL_Dealer_Sheet {
 	 * @return string
 	 */
 	public static function translate_label( $text, $key = '' ) {
-		if ( 'godin' !== oli_sl_get_option( 'design_preset', '' ) || is_admin() || ! self::is_french() ) {
+		if ( 'minimal' !== oli_sl_design_preset() || is_admin() || ! self::is_french() ) {
 			return $text;
 		}
 		$map = self::french_labels();

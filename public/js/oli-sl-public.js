@@ -461,7 +461,7 @@
 			});
 		}
 		var catInputs = this.el.querySelectorAll('.oli-sl-category, input[name="oli_sl_category[]"]');
-		if (settings.designPreset === 'godin') {
+		if (settings.designPreset === 'minimal') {
 			Array.prototype.forEach.call(catInputs, function (input) {
 				input.addEventListener('change', function () {
 					if (self.addressInput && self.addressInput.value) {
