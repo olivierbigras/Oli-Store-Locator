@@ -8,3 +8,4 @@ composer.lock export-ignore
 .gitignore export-ignore
 FEATURE-MAP.md export-ignore
 .gitattributes export-ignore
+/.wordpress-org export-ignore
