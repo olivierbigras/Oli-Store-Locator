@@ -2,6 +2,12 @@
 
 All notable changes to Oli Store Locator are documented in this file.
 
+## Unreleased
+
+### Packaging
+
+- Exclude all Markdown files (`.md` extensions in any letter case, at any directory depth) from the distributable ZIP via `.gitattributes` export-ignore. `readme.txt` and `LICENSE.txt` remain in the archive.
+
 ## 0.3.2 — 2026-12-24
 
 ### Fixed
