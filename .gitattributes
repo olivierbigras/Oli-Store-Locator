@@ -6,5 +6,9 @@ phpcs.xml.dist export-ignore
 composer.json export-ignore
 composer.lock export-ignore
 .gitignore export-ignore
-FEATURE-MAP.md export-ignore
+# Keep readme.txt (WordPress.org listing) and LICENSE.txt. All Markdown is omitted.
+*.md export-ignore
+*.MD export-ignore
+*.Md export-ignore
+*.mD export-ignore
 .gitattributes export-ignore
