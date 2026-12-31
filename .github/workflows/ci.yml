@@ -66,6 +66,30 @@ jobs:
           md5sum oli-store-locator.zip | tee oli-store-locator.zip.md5
           cat oli-store-locator.zip.md5
 
+      - name: Vérifier absence de fichiers Markdown dans le ZIP
+        run: |
+          python3 - <<'PY'
+          import os
+          import sys
+          import zipfile
+
+          zip_path = "dist/oli-store-locator.zip"
+          if not os.path.isfile(zip_path):
+              print(f"::error::ZIP introuvable : {zip_path}")
+              sys.exit(1)
+
+          found = False
+          with zipfile.ZipFile(zip_path) as archive:
+              for name in archive.namelist():
+                  lowered = name.lower()
+                  if lowered.endswith(".md") or lowered.endswith(".markdown"):
+                      print(f"::error::{name}")
+                      found = True
+
+          if found:
+              sys.exit(1)
+          PY
+
       - name: Upload ZIP artifact
         uses: actions/upload-artifact@v4
         with:
