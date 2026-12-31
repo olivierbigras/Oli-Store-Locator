@@ -17,5 +17,3 @@ FEATURE-MAP.md export-ignore
 *.Md export-ignore
 *.mD export-ignore
 *.MARKDOWN export-ignore
-# Temporaire : forcer l’inclusion de test.MD dans git archive pour prouver l’échec CI.
-test.MD -export-ignore
