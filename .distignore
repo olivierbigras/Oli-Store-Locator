@@ -1,1 +1,5 @@
 /.wordpress-org
+
+# Aucun fichier Markdown dans le paquet de distribution.
+*.md
+*.markdown
