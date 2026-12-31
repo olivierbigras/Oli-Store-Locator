@@ -9,3 +9,7 @@ composer.lock export-ignore
 FEATURE-MAP.md export-ignore
 .gitattributes export-ignore
 /.wordpress-org export-ignore
+
+# Aucun fichier Markdown dans le paquet de distribution.
+*.md export-ignore
+*.markdown export-ignore
