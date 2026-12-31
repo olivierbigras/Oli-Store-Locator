@@ -3,3 +3,7 @@
 # Aucun fichier Markdown dans le paquet de distribution.
 *.md
 *.markdown
+*.MD
+*.Md
+*.mD
+*.MARKDOWN
